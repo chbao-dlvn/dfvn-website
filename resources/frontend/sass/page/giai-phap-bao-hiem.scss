@@ -1,0 +1,20 @@
+@import '../variables';
+@import '../bootstrap-base';
+
+// 8. Add additional custom code here
+@import "bootstrap/scss/forms";
+
+.search-swap {
+    margin-top: -37px;
+
+}
+
+.custom-breadcrumb {
+    margin-top: 100px;
+}
+
+@media screen and (max-width: 500px){
+    .search-swap .container{
+        padding: 0 11px;
+    }
+}

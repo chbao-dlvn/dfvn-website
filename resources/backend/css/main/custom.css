@@ -1,0 +1,8 @@
+#sidebar .exact-active > a {
+    color: #009b06 !important;
+}
+
+.required-input {
+    color: red;
+    margin-left: 2px
+}

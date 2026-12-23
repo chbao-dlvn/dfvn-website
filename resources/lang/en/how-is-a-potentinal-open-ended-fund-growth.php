@@ -1,0 +1,20 @@
+<?php
+return [
+    'title' => 'How is a potential open-ended fund growth?',
+    'breadcrumb_home' => 'Home',
+    'breadcrumb_learning_to_invest' => 'Learning to invest',
+    'breadcrumb_open_ended_fund_basics' => 'Open-ended fund basics',
+    'breadcrumb_open_ended_fund_basics_detail' => 'Open-ended Fund Basics Detail',
+    'section_title' => 'Open-ended Fund Basics',
+    'section_question' => 'HOW IS A POTENTIAL OPEN-ENDED FUND GROWTH?',
+    'section_paragraph_1' => 'Some individual investors tend to prefer short-term investments and tend to find profits in the short term. Therefore, investors are willing to accept very high risks to speculate and surf securities, gold, currency and real estate. Or there are investors who choose safe solutions such as sending banks with low interest rates. These forms are preferable to choose investment methods that are stable and effective in the long term such as putting money into open ended funds even though the profit of this type is not low.',
+    'section_paragraph_2' => 'According to DFVN\'s research, Vietnam\'s stock market has developed more steadily and sustainably since 2012; The first open-ended fund appeared in Vietnam in 2013. Since then, the value that fund management companies bring to investors through open-ended fund products is very remarkable, in the context Vietnam stock market has a lot of potential but is quite volatile in the short term and investment demand of potential customers is very large, almost unmet.',
+    'section_paragraph_3' => 'By the end of June 2019, the market had 28 active open-ended funds with a total asset value of VND 17,810 billion - accounting for about 0.3% of GDP. In developed countries, this rate is over 30%.',
+    'contact_us' => 'CONTACT US',
+    'open_ended_fund_menu_title' => 'Open-ended Fund Basics Menu',
+    'open_ended_fund_menu_item_1' => '1. What is Open-ended Fund?',
+    'open_ended_fund_menu_item_2' => '2. What is benefits of open-ended fund?',
+    'open_ended_fund_menu_item_3' => '3. Who is the open-ended fund suitable for?',
+    'open_ended_fund_menu_item_4' => '4. How is a potential open-ended fund growth?',
+    'open_ended_fund_menu_item_5' => '5. How to invest in the open-ended fund?',
+];

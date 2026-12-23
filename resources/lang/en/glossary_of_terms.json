@@ -1,0 +1,169 @@
+[
+    {
+        "name": "Auditing Company",
+        "description": "Is an independent company, appointed by the General Meeting of Investors, Investment Fund performing the auditing of the Fund’s annual assets."
+    },
+    {
+        "name": "AML",
+        "description": "Anti-money laundering."
+    },
+    {
+        "name": "Accepted Redemption Orders",
+        "description": "Redemption orders from Unitholders that are accepted for execution after the number of Fund Units to be redeemed has been confirmed as held by such Unitholders."
+    },
+    {
+        "name": "Accepted Switching Orders",
+        "description": "Switching orders from Unitholders that are accepted for execution after the number of Fund Units to be redeemed has been confirmed as held by such Unitholders."
+    },
+    {
+        "name": "Accepted Transfer Orders",
+        "description": "Transfer orders from Unitholders that are accepted for execution."
+    },
+    {
+        "name": "Accepted Subscription Orders",
+        "description": "Subscription orders from investors that are accepted for execution after the subscription documents have been accepted and receipt of full payment has been confirmed."
+    },
+    {
+        "name": "Business Day",
+        "description": "A day on which the stock exchanges in Vietnam are open for business"
+    },
+    {
+        "name": "Closed-end Fund",
+        "description": "Means a public fund whose fund certificates, upon having been offered for sale to the public, shall not be redeemed as requested by investors before life time ended or dissolution."
+    },
+    {
+        "name": "Custodian Bank",
+        "description": "Bank granted to undertake the preservation and depository of securities, economic contracts, documents relating to the Fund’s assets, in addition to its custodian of the Fund’s activities. The Custodian Bank shall be designated by the General Meeting of Investors."
+    },
+    {
+        "name": "Cut-off time",
+        "description": "The point of time before which orders received can be executed on the Trading Day."
+    },
+
+    {
+        "name": "Distribution agent",
+        "description": "Defined as a capable entity operating in the fields of securities, finance, and banking, to be designated by the fund management company to distribute non-exclusive fund certificates subject to the Contract for distribution of fund certificates."
+    },
+    {
+        "name": "Fund Dividend",
+        "description": "Defined as the Fund’s outstanding profits that are decided distribute, upon any valid costs and expenses having been deducted, by the General Meeting of Investors, in accordance with the Investors’ proportional ownership."
+    },
+    {
+        "name": "Fund unit",
+        "description": "Defined as the Charter Capital which is divided into equal units with par value of VND10,000 per unit at its initial issue, each of which shall represent an equal proportion of profit and capital of the Fund."
+    },
+    {
+        "name": "Fund's Charter Capital",
+        "description": "<span>Defined as the total capital in cash, as recorded in initial public offering, contributed by all Investors.</span>"
+    },
+    {
+        "name": "Fund certificate",
+        "description": "Means the securities issued by Fund Management company on behalf of Investment Fund, which certify lawful rights and benefits of investors with regard to the assets or capital of the Fund as counted in a proportion equal to the Fund’s unit contributed to the charter capital of Investment Fund by such Investors."
+    },
+    {
+        "name": "Fund's Charter",
+        "description": "Defined as the charter, adopted by the investors at the General Meeting of Investors, to be prepared in accordance with the relevant regulations of the Vietnamese laws, for governing the organization and operation of the Fund."
+    },
+    {
+        "name": "Fund Representative Board",
+        "description": "The board elected by the General Investors Meeting to act on their behalf to supervise the operations Fund, Fund Management Company and Fund’s supervisory bank."
+    },
+    {
+        "name": "Financial Year",
+        "description": "A 12 (twelve) month period starting on 1 January and ending on 31 December of a calendar year. The first financial year shall be from the day on which the certificate for registration of establishment of a Fund is issued by the SSC to the end of 31 December of such year, unless the remaining period of the first financial year is under 3 (three) months, in which case the first financial year shall end on 31 December of the following calendar year."
+    },
+    {
+        "name": "General Investors Meeting",
+        "description": "Defined as a regular or irregular general meeting of investors where investors are entitled to vote, to pass important matters relating to Investment Fund. It is the supreme power of Investment Fund."
+    },
+    {
+        "name": "HNX",
+        "description": "Hanoi Stock Exchange."
+    },
+
+    {
+        "name": "HSX",
+        "description": "Ho Chi Minh City Stock Exchange."
+    },
+    {
+        "name": "Investor",
+        "description": "Defined as a domestic or foreign holder, whether individual or organization, of fund certificates."
+    },
+    {
+        "name": "IPO",
+        "description": "The first offering of Fund Units of that Fund for subscription to the public"
+    },
+    {
+        "name": "KYC",
+        "description": "Know-your-customer."
+    },
+    {
+        "name": "Member fund",
+        "description": "Means investment fund which has the number of members with capital contribution not over 30 and they are institutors only."
+    },
+    {
+        "name": "Management Fee",
+        "description": "Defined as the fee payable to the Fund Management Company for its provision of fund management service as defined in the Prospectus."
+    },
+    {
+        "name": "Net Asset Value or NAV",
+        "description": "The total value of the assets held by a Fund minus its liabilities for a Fund on a Valuation Day"
+    },
+    {
+        "name": "Open-ended fund",
+        "description": "Means a mutual fund which means it is a pool of assets contributed by many investors pursuing the same, common investment objective, is managed by professional fund management companies and regulated by special laws to ensure that normal investors can benefit from pooling their savings with other investors. An open-ended fund is an open fund meaning it there is no fixed investment duration or fixed number of investors and allows the purchase and sale of units in its pool of assets at the Net Asset Value (“NAV”) on any trading day; this ensures that all investors, existing and new, are treated equally and fairly."
+    },
+    {
+        "name": "Prospectus",
+        "description": "Defined as documents or electronic data to disclose accurate, true, objective information relating to the offer for sale of fund certificates."
+    },
+    {
+        "name": "Public fund",
+        "description": "Means investment fund offers fund certificates in public"
+    },
+
+    {
+        "name": "Prospectus",
+        "description": "The document provides accurate, truthful and objective information of the Fund and information about the offerings and transactions of the Fund’s Certificates."
+    },
+    {
+        "name": "Record Date",
+        "description": "The date on which the Unitholders recorded in the Register are considered eligible for attendance at an Investors General Meeting, for dividend payments and other Fund actions"
+    },
+    {
+        "name": "Register",
+        "description": "The document providing details of every Unitholder of the Fund."
+    },
+    {
+        "name": "Supervisory Bank",
+        "description": "The bank providing the services of safekeeping and custody of securities; verifying the Fund’s legal assets, economic contracts, and other documents inrelation to the Fund’s assets; supervising the Fund’s operations, and monitoring the asset management activities related to the Fund conducted by the Manager."
+    },
+    {
+        "name": "Systematic Investment Plan (“SIP”)",
+        "description": "A systematic investment plan, which is a plan to make investments in Funds at a regular frequency."
+    },
+    {
+        "name": "Trading Day",
+        "description": "A Business Day on which the Manager, on behalf of a Fund, issues, redeems, switches and/or transfers Fund Certificates."
+    },
+    {
+        "name": "Unitholder",
+        "description": "An investor registered as owner of Units in the Register"
+    },
+    {
+        "name": "Valuation Day",
+        "description": "A day on which the NAV of a Fund is calculated as specified in the Prospectus."
+    },
+    {
+        "name": "VN Index",
+        "description": "The index of the Ho Chi Minh Stock Exchange (“HSX”)."
+    },
+    {
+        "name": "VN100 Index",
+        "description": "The index of 100 (one hundred) largest market capitalization and high liquidity stocks on the HSX."
+    },
+    {
+        "name": "VN30 Index",
+        "description": "The index of 30 (thirty) largest market capitalization and high liquidity stocks on the HSX."
+    }
+]

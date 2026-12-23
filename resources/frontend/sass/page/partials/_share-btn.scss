@@ -1,0 +1,56 @@
+@import '../../variables';
+.swap-apply {
+    display: none;
+    @media screen and (max-width: 768px){
+        display: block;
+        position: fixed;
+        right: 0;
+        top: 40%;
+        z-index: 999;
+        background-color: var(--bs-title2-text-emphasis);
+        border-radius: 5px 0 0 5px;
+        &.landing-page-tuyen-dung{
+            top: 85%;
+        }
+
+        .btn-apply {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.2s;
+            .text {
+                transition: all 0.2s;
+                text-align: center;
+                flex-grow: 1;
+                &__block {
+                    display: none;
+                    transition: all 0.2s;
+                }
+            }
+
+            .icon {
+                background: rgba(222, 24, 31, 1);
+                padding: 6px;
+                width: 40px;
+                height: 40px;
+                cursor: pointer;
+            }
+
+        }
+        &:hover {
+            width: 174px;
+            //padding-left: 14px;
+            .text {
+                height: 40px;
+                padding: 10px 5px;
+                &__block {
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    height: 100%;
+                    transition: all 0.2s;
+                }
+            }
+        }
+    }
+}

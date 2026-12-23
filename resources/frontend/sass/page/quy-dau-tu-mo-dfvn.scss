@@ -1,0 +1,471 @@
+
+@import '../variables';
+@import '../bootstrap-base';
+
+.border-left{
+    border-left: 2px solid #D2A143;
+    padding-left: 8px;
+    display: inline-block;
+}
+
+.dai-btn.dfvn{
+    width: auto !important;
+    padding-left: 17px;
+    padding-right: 17px;
+}
+
+.quy-dau-tu-mo-dfvn{
+    .section-header__title {
+        text-align: center !important;
+    }
+    .section-header__subtitle {
+        text-align: center !important;
+        color: var(--bs-title-text-emphasis);
+    }
+}
+
+.one-banner.child.dfvn-banner{
+    background-image: url(../../../frontend/images/temp/dfvn-wavetranparent.png), linear-gradient(291deg, #C6AC8F 0%, #F4EEE8 76.82%) !important;
+    background-repeat: no-repeat;
+    background-position: top 30px right -120px, center right;
+    background-size: 100%, 100%;
+    background-blend-mode: screen;
+
+    @media screen and (min-width: 768px) {
+        background-position: top -15px right -25px, center right;
+        background-size: 45%, 100%;
+    }
+
+    @media screen and (min-width: 992px) {}
+
+    @media only screen and (min-width: 1200px)  and (max-width: 1440px){
+        // background-position: top -60px right -70px, center right;
+        background-position: top 70px right 60px, center right;
+        background-size: 45%, 100%;
+    }
+
+    @media screen and (min-width: 1441px) {
+        //background-position: top -65px right 45px, center right;
+        background-position: top 75px right 80px, center right;
+        background-size: 45%, 100%;
+    }
+
+    .content .desc{
+        &.dfvn-banner-desc{
+            font-size: pxToRem(14px);
+            @media screen and (min-width: 992px) {
+
+            }
+            @media screen and (min-width: 992px) {
+                font-size: pxToRem(20px);
+            }
+        }
+    }
+
+    .content .external-link{
+        font-size: pxToRem(12px);
+        @media screen and (min-width: 992px) {
+
+        }
+        @media screen and (min-width: 992px) {
+            font-size: pxToRem(14px);
+        }
+    }
+}
+
+.container.dfvn-banner{
+    picture {
+        img{
+            height: 210px;
+            padding-bottom: 15px;
+            @media screen and (min-width: 768px) {
+
+            }
+
+            @media screen and (min-width: 992px) {
+                height: 250px;
+            }
+
+            @media screen and (min-width: 1200px) {
+                height: 365px;
+            }
+        }
+    }
+
+}
+
+.advantages-wrapper{
+
+    padding: 26px 0;
+    border-radius: 18px;
+    background-color: $bg-color;
+
+    @media screen and (min-width: 768px) {
+        border-radius: 24px;
+    }
+
+    @media screen and (min-width: 960px) {
+        padding: 26px 68px;
+    }
+
+    .outstanding-advantages__slider{
+        margin-top: 26px;
+        padding: 0;
+        @media screen and (min-width: 768px) {
+            padding: 0 13px;
+        }
+
+        @media screen and (min-width: 960px) {
+            padding: 0 26px;
+        }
+    }
+
+    .advantagesSwiper{
+        padding-bottom: 0;
+        @media screen and (min-width: 768px) {
+            //padding-bottom: 26px
+        }
+    }
+
+    .swiper-slide {
+        height: auto;
+        border-radius: 18px;
+        padding: 6px;
+        color: $secondary-color;//var(--bs-secondary-text-emphasis);
+        transition: background-color 0.35s ease;
+        &:hover{
+            background: $primary-color;
+            color: #FFF;
+        }
+
+        min-height: 268px;
+    }
+
+    .swiper-pagination-add-on-product{
+        margin-top: 26px;
+        height: 10px;
+        line-height: 10px;
+    }
+
+    .advantages-item{
+        border-radius: 18px;
+        padding-top: 20px;
+        padding-bottom: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+
+        &__icon{
+            width: 75px;
+            height: 75px;
+            background-color: #FFF;
+            border: 1px solid $be_light;
+            border-radius: 100px;
+            margin-bottom: 8px;
+            @media screen and (min-width: 768px) {
+                width: 64px;
+                height: 64px;
+                margin-bottom: 24px;
+            }
+        }
+        &__title{
+            font-size: pxToRem(20px);
+            line-height: 23px;
+            font-weight: 500;
+            margin-bottom: 10px !important;
+            @media screen and (min-width: 768px) {
+                font-size: pxToRem(18px);
+            }
+        }
+        &__desc{
+            font-size: pxToRem(14px);
+            font-weight: 300;
+            line-height: 19px;
+            @media screen and (min-width: 768px) {
+                font-size: pxToRem(14px);
+            }
+        }
+    }
+}
+
+.extra-links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 26px;
+    margin-bottom: 26px;
+
+    @media screen and (min-width: 768px) {
+        flex-direction: row;
+    }
+
+    &__item{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding-left: 16px;
+        padding-right: 16px;
+        span{
+            font-size:pxToRem(14px);
+            color: var(--bs-secondary-text-emphasis);
+            font-weight: 600;
+            margin-right: 18px;
+        }
+
+        &__first-icon{
+            margin-right: 10px;
+        }
+
+        &__last-icon{
+            svg{
+                width: 10px;
+                height: 10px;
+                fill: var(--bs-title2-text-emphasis);
+            }
+        }
+    }
+
+}
+
+.itrust-info-wrapper{
+
+    padding: 0;
+    @media screen and (min-width: 768px) {
+        padding: 0 30px;
+    }
+    @media screen and (min-width: 992px) {
+        padding: 0 67px;
+    }
+
+    .itrust-info-block{
+        border-radius: 24px;
+        background: linear-gradient(291deg, #C6AC8F 0%, #F4EEE8 76.82%);
+
+        &__content{
+            padding: 25px 25px 0 25px;
+
+            @media screen and (min-width: 992px) {
+                padding-left: 75px;
+                padding-top: 75px;
+                padding-bottom: 0px;
+            }
+
+            @media screen and (min-width: 1200px) {
+                padding-bottom: 75px;
+                padding-right: 0;
+            }
+
+            &__title{
+                color: $dark-color;
+                font-size: pxToRem(24px);
+                font-weight: 700;
+                line-height: 35px;
+                @media screen and (min-width: 992px) {
+                    font-size: pxToRem(30px);
+                }
+            }
+
+            &__desc{
+                color: $secondary-color; //var(--bs-secondary-text-emphasis);
+                font-size: pxToRem(14px);
+                font-weight: 400;
+                line-height: 19px;
+                margin-top: 26px;
+                margin-bottom:0;
+            }
+
+            &__view-detail{
+                margin-top: 32px;
+                color: $title-color2;//var(--bs-title2-text-emphasis);
+                font-size: pxToRem(12px);
+                font-weight: 300;
+                line-height: 17px;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+
+                &:hover {
+                    color: $primary-color;
+                    .itrust-info-block__content__view-detail__icon{
+                        background-color: $primary-color;
+                    }
+                }
+
+                &__icon{
+                    background-color: $bg-color4;
+                    border-radius: 100px;
+                    width: 16px;
+                    height: 16px;
+                    margin-left: 8px;
+                    display: inline-flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    svg{
+                        width: 10px;
+                        height: 10px;
+                        fill: $white-color;
+                    }
+                }
+
+            }
+        }
+
+        &__photo{
+            img{
+                width: 90%;
+                border-radius: 24px;
+                @media screen and (min-width: 992px) {
+                    width: 530px;
+                }
+            }
+        }
+    }
+}
+
+.fund-management{
+
+    padding: 0px;
+    @media screen and (min-width: 768px) {
+        padding: 0 30px;
+    }
+
+    @media screen and (min-width: 992px) {
+        padding: 0 63.5px;
+    }
+
+    .dfvn-logo{
+        flex: 0 auto;
+    }
+
+    &__info{
+        padding-left: 0;
+        @media screen and (min-width: 768px) {
+
+        }
+
+        @media screen and (min-width: 992px) {
+            padding-left: 61px;
+        }
+    }
+
+    &__msg{
+        font-size: pxToRem(20px);
+        font-weight: 500;
+        color: var(--bs-calender-text-emphasis);
+        line-height: 29px;
+        text-indent: -0.82em;
+        padding-left: 38px;
+        @media screen and (min-width: 768px) {
+            font-size: pxToRem(22px);
+        }
+        @media screen and (min-width: 992px) {
+            font-size: pxToRem(24px);
+        }
+    }
+    &__desc{
+        color: var(--bs-body1-text-emphasis);
+        text-align: justify;
+        font-size: pxToRem(16px);
+        font-weight: 300;
+        line-height: 23px; /* 127.778% */
+        margin-top: 16px !important;
+
+        @media screen and (min-width: 768px) {
+
+        }
+        @media screen and (min-width: 992px) {
+            font-size: pxToRem(18px);
+        }
+
+        b{
+            font-weight: 600;
+        }
+    }
+
+    q::before{
+        content: open-quote;
+        vertical-align: -0.3em;
+        padding-right: 21px;
+    }
+
+    q::after{
+        content: close-quote;
+        margin-left: 0.5em;
+        vertical-align: -0.1em;
+        transform: translateY(23px);
+
+        @media screen and (min-width: 768px) {
+            margin-left: 0.5em;
+        }
+    }
+
+    q::before, q::after {
+        color: var(--bs-calender-text-emphasis);
+        quotes: "\201C""\201D""\2018""\2019";
+        display: inline-block;
+        font-family: sans-serif;
+        line-height: 0.1em;
+        font-size: pxToRem(48px);
+        font-weight: 500;
+
+        @media screen and (min-width: 768px) {
+            font-size: pxToRem(48px);
+        }
+    }
+}
+
+.istrust-wrapper{
+
+    padding: 0;
+    @media screen and (min-width: 768px) {
+        padding: 0 30px;
+    }
+
+    @media screen and (min-width: 992px) {
+        padding: 0 99.5px;
+    }
+
+    .itrust-app-block{
+        margin-top: 26px;
+        border-radius: 24px;
+        padding: 0 0 25px 0;
+        background: linear-gradient(45deg, #F4EEE8,#C6AC8F);
+
+        @media screen and (min-width: 768px) {
+            padding:30px 0;
+        }
+
+        @media screen and (min-width: 992px) {
+            padding: 53px 0;
+        }
+
+        &__feature{
+            padding-left: 0px;
+            @media screen and (min-width: 768px) {
+                padding-left: 65px;
+            }
+        }
+
+        .app-feature{
+            margin-left:0;
+            margin-bottom: 31px;
+            padding: 0;
+            font-size: pxToRem(16px);
+            line-height: 33px;
+            li{
+                color: $secondary-color;//var(--bs-secondary-text-emphasis);
+            }
+        }
+
+        .store-block{
+            margin-top: 31px;
+        }
+    }
+
+    .app-screenshot{
+        max-width: 90%;
+        @media screen and (min-width: 768px) {
+            max-width: 100%;
+        }
+    }
+}

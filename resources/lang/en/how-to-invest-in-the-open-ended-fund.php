@@ -1,0 +1,22 @@
+<?php
+return [
+    'title' => 'Open-ended Fund Basics',
+    'breadcrumb_home' => 'Home',
+    'breadcrumb_learning_invest' => 'Learning to invest',
+    'breadcrumb_open_ended_fund_basics' => 'Open-ended fund basics',
+    'breadcrumb_open_ended_fund_detail' => 'Open-ended Fund Basics Detail',
+    'section_title' => 'HOW TO INVEST IN THE OPEN-ENDED FUND',
+    'investment_instructions' => 'The way to invest in open funds is simple, convenient and easy to control. Specific steps to invest in open-ended funds are as follows:',
+    'investment_image_alt' => 'how to invest',
+    'investment_opportunity' => 'To encourage investors to participate and experience the opportunity to invest in Vietnam\'s stock market through the DFVN-CAF Fund, DFVN is offering System investment program (SIP) with many attractive advantages for investors. After completing the registration procedure for the SIP with DFVN, the Automatic Transaction Order will be valid, investors only need to periodically transfer money without having to add a Buy Order as a normal investment form. Investors can monitor their investment progress through the fund transfer confirmation, inform the transaction results and monthly account statements sent to investors by DFVN.',
+    'sip_guide' => 'Please refer to the SIP guide ',
+    'sip_guide_here' => 'Click',
+    'contact_us' => 'CONTACT US',
+    'menu_1' => '1. What is Open-ended Fund?',
+    'menu_2' => '2. What is benefits of open-ended fund?',
+    'menu_3' => '3. Who is the open-ended fund suitable for?',
+    'menu_4' => '4. How is a potential open-ended fund growth?',
+    'menu_5' => '5. How to invest in the open-ended fund?',
+    'image_url' => '/dfvn/sites/default/files/inline-images/Annotation%202019-09-30%20150432_1.png',
+    'image_alt' => 'how to invest',
+];

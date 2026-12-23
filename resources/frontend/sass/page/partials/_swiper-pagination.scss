@@ -1,0 +1,30 @@
+@import "../../variables";
+
+.swiper-pagination .swiper-pagination-bullet-active,
+.swiper-pagination-product .swiper-pagination-bullet-active,
+.swiper-pagination-add-on-product .swiper-pagination-bullet-active{
+    background: $be_light2;
+    width: 21px !important;
+    height: 10px !important;
+    border-radius: 10px;
+}
+
+.swiper-pagination .swiper-pagination-bullet,
+.swiper-pagination-add-on-product .swiper-pagination-bullet ,
+.swiper-pagination-product .swiper-pagination-bullet{
+    background: $be_light2;
+    opacity: 1;
+    transition: all .3s;
+}
+
+.swiper-pagination-bullet{
+    width: 8px !important;
+    height: 8px !important;
+}
+
+.swiper-pagination-bullets.swiper-pagination-horizontal{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}

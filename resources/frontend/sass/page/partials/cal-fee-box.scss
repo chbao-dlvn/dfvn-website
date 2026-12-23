@@ -1,0 +1,392 @@
+@import '../../variables';
+
+label.error {
+    font-size: 12px;
+    position: absolute;
+    left: 0;
+    bottom: -20px;
+    color: #dc3545;
+}
+.input-container {
+    position: relative;
+    .label {
+        font-weight: 300;
+        font-size: 14px;
+        line-height: 19px;
+        color: #575F76;
+        padding-left: 18px;
+        margin-top: 18px;
+        display: none;
+        opacity: 0;
+        transition: all 0.3s;
+    }
+    .inputtext {
+        width: 1px;
+        height: 18px;
+        background: #DE181F;
+        position: absolute;
+        z-index: 999;
+        left: 12px;
+        bottom: 12px;
+    }
+    input {
+        border-radius: 8px;
+        background: var(--pri-ivory, #F7F4EF);
+        outline: none;
+        box-shadow: none;
+        padding-left: 20px;
+        border: 0;
+        height: 45px;
+        caret-color: #de181f;
+        &::placeholder {
+            color: var(--neu-black-04, #717A97);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 300;
+            line-height: 21px;
+        }
+
+    }
+    input{
+        &:active, &:focus {
+            background: var(--pri-ivory, #F7F4EF);
+            outline: none;
+            box-shadow: none;
+        }
+    }
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    /* Firefox */
+    input[type=number] {
+        -moz-appearance: textfield;
+    }
+}
+.select__trigger {
+    background: #F7F4EF;
+    color: #212529;
+    font-weight: 400;
+}
+.custom-select label.label{
+    background: #F7F4EF;
+}
+.input-container.active {
+    background: #F7F4EF;
+    border-radius: 8px;
+    .label {
+        display: inline-block;
+        opacity: 1;
+    }
+    input {
+        padding-left: 18px;
+    }
+    .inputtext {
+        display: none;
+    }
+}
+.cal-fee-box-wrapper{
+    padding: 0;
+    @media screen and (min-width: 960px) {
+        padding: 0 55px;
+    }
+
+    .cal-fee-box{
+
+        border: 1.5px solid rgba(181, 172, 156, 0.5); //$be_dark;
+        border-radius: 16px;
+        box-shadow: 0 15px 25px rgb(0 0 0 / 5%);
+        background-color: #FFF;
+
+        @media screen and (min-width: 992px) {
+            border: 5px solid rgba(181, 172, 156, 0.5); //$be_dark;
+            border-radius: 24px;
+        }
+
+        &__step{
+            padding: 24px;
+            border-radius: 16px 16px 0px 0px;
+            color: $secondary-color; //var(--bs-secondary-text-emphasis);
+            background-image: url('../../../images/common/cal-fee-box-bg.png'), url('../../../images/common/pattern-bg-real.jpg');
+            background-repeat: no-repeat, repeat;
+            background-position: bottom right, top left;
+            background-size: 130px;
+
+            width: 100%;
+
+            @media screen and (min-width: 960px) {
+                background-size: 160px, auto;
+                width: 50%;
+            }
+
+            @media screen and (min-width: 992px) {
+                padding: 26px 10px 26px 26px;
+                border-radius: 19px 0 0 19px;
+            }
+
+            @media screen and (min-width: 1200px) {
+                width: 45%;
+            }
+
+            &__title{
+                font-size:pxToRem(16px);
+                font-weight: 300;
+                line-height: 20px;
+                @media screen and (min-width: 992px) {
+                    font-size:pxToRem(18px);
+                    line-height: 23px;
+                }
+            }
+        }
+
+        &__form{
+            font-weight: 300;
+            line-height: 23px;
+            padding: 24px 24px 55px 24px;
+            color: $title-color;
+
+            @media screen and (min-width: 768px) {
+                padding: 24px;
+            }
+
+            @media screen and (min-width: 960px) {
+                padding: 26px;
+            }
+
+            b{
+                font-weight: 600;
+            }
+
+            input[type=text]{
+                background-color: #F7F4EF !important;
+                color: #212529 !important;
+            }
+
+            &__title{
+                color: $secondary-color; //var(--bs-secondary-text-emphasis);
+                line-height: 23px;
+                margin-bottom: 8px;
+
+                font-size:pxToRem(16px);
+
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                }
+            }
+
+            &__subtitle{
+                margin-bottom: 24px;
+                line-height: 19px;
+                font-size:pxToRem(16px);
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                    margin-bottom: 26px;
+                }
+            }
+
+            &__label{
+                line-height:23px;
+                margin-bottom: 8px;
+                font-size:pxToRem(16px);
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                }
+            }
+
+            .product .select__trigger{
+                border: none;
+                color: #2f3340;
+                font-weight: 600;
+                border-bottom: 2px dashed #EAE9E7;
+                outline: none;
+                font-size: 16px;
+                background-color: #fff;
+                border-radius: 0;
+                padding: 0;
+                margin-bottom: 0;
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                }
+                .swap-span {
+                    // width: 250px;
+                    display: inline-block;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                }
+
+                //-webkit-appearance: none;
+                //-moz-appearance: none;
+                //appearance: none;
+            }
+
+            &__user-age-input{
+                margin-bottom: 24px;
+                margin-top: 24px;
+                display: flex;
+                flex-direction: row;
+                align-items: end;
+
+                font-size:pxToRem(16px);
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                    margin-bottom: 26px;
+                    margin-top: 24px;
+                }
+
+                input{
+                    color: $secondary-color; //var(--bs-secondary-text-emphasis);
+                    font-weight: 600;
+                    border: none;
+                    border-bottom: 2px dashed #EAE9E7;
+                    margin-left: 15px !important;
+                    margin-right: 15px;
+                    width: 80px;
+                    outline: none;
+                    background-color: #FFF;
+
+                    font-size:pxToRem(18px);
+                    @media screen and (min-width: 960px) {
+                        font-size:pxToRem(18px);
+                    }
+                }
+            }
+
+            .you-are-label{
+                font-size:pxToRem(16px);
+                @media screen and (min-width: 960px) {
+                    font-size:pxToRem(18px);
+                }
+            }
+
+            &__user_gender{
+                margin-left: 72px;
+                font-size:pxToRem(16px);
+                @media screen and (min-width: 960px) {
+                    margin-left: 90px;
+                    font-size:pxToRem(18px);
+                }
+                &__item{
+                    width: 48px;
+                    height: 48px;
+                    border-radius: 8px;
+                    margin-right: 30px;
+
+                    &.active{
+                        border: 2px solid #FABBB4;
+                        box-shadow: 0 0px 10px rgb(0 0 0 / 12%);
+                    }
+                }
+            }
+
+        }
+
+        .next-btn-wrapper{
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -20px;
+
+            @media screen and (min-width: 768px) {
+                position: relative;
+                bottom: 0;
+            }
+        }
+
+        .next-btn{
+            min-width: 169px;
+            height: 44px;
+            justify-content: center;
+            /* inline-size: -moz-fit-content;
+            inline-size: -webkit-fill-available;
+            inline-size: fit-content; */
+            @media screen and (min-width: 768px) {
+                min-width: 131px;
+                height: 41px;
+            }
+        }
+
+        .cal-fee-timeline {
+            position: relative;
+
+            &__item{
+                margin-top: 16px;
+                //margin-bottom: 16px;
+                height: 33px;
+
+                @media screen and (min-width: 960px) {
+                    margin-top: 38px;
+                    //margin-bottom: 38px;
+                    height: auto;
+                }
+
+                &.first-child{
+                    margin-top: 24px;
+                    @media screen and (min-width: 960px) {
+                        margin-top: 32px;
+                    }
+                }
+
+                &__title{
+                    font-size: pxToRem(16px);
+                    font-weight: 300;
+                    margin-left: 24px;
+
+                    &.active{
+                        font-weight: 600;
+                    }
+
+                    @media screen and (min-width: 960px) {
+                        font-size: pxToRem(18px);
+                    }
+                }
+            }
+
+        }
+
+        .line-step {
+            bottom: 5px;
+            left: 5px;
+            position: absolute;
+            top: 5px;
+            z-index: 0;
+            border: dashed 0.7px #FADCD9;
+        }
+
+        .step-dot.active {
+            align-items: center;
+            color: #fff;
+            display: flex;
+            font-size: 14px;
+            font-weight: 700;
+            justify-content: center;
+            line-height: 20px;
+            z-index: 999;
+            box-shadow: 0 4px 4px rgb(0 0 0 / 19%);
+
+            background-color: #FFF;
+            border: 3px solid #F2A71B;
+            width: 11px;
+            height: 11px;
+        }
+
+        .step-dot {
+            border-radius: 100px;
+            flex: 0 0 auto;
+            z-index : 1;
+
+            background-color: transparent;
+            border: 1px solid #2F3340;
+            width: 11px;
+            height: 11px;
+
+            background-image: url("../../../images/common/bg-pattern.webp");
+            background-repeat: repeat;
+        }
+
+    }
+
+}
+

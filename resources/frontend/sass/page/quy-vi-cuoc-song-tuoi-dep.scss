@@ -1,0 +1,233 @@
+@import '../variables';
+@import '../bootstrap-base';
+
+.container.qvcstd-banner{
+    padding: 0;
+    @media screen and (min-width: 768px){
+        padding: 0 50px;
+    }
+    @media screen and (min-width: 960px){
+        padding: 0 110px;
+    }
+    picture {
+        justify-content: center !important;
+        img{
+            padding-bottom: 10px;
+            &.img-banner{
+                max-width: 160px !important;
+                @media screen and (min-width: 375px){
+                    max-width: 180px !important;
+                }
+
+                @media screen and (min-width: 426px){
+                    max-width: 180px !important;
+                }
+
+                @media screen and (min-width: 768px){
+                    max-width: 180px !important;
+                }
+                @media screen and (min-width: 960px){
+                    max-width: 220px !important;
+                }
+                @media screen and (min-width: 1200px){
+                    max-width: 309px !important;
+                }
+            }
+
+            @media screen and (min-width: 768px){
+                padding-bottom: 15px;
+            }
+            @media screen and (min-width: 1200px){
+                padding-bottom: 25px;
+            }
+        }
+
+        @media screen and (min-width: 426px){
+            justify-content: end !important;
+        }
+        @media screen and (min-width: 960px){
+
+        }
+        @media screen and (min-width: 1200px){
+
+        }
+
+    }
+}
+
+.one-banner .content .desc.qvcstd-banner-desc{
+    font-size: pxToRem(18px);
+    font-weight:300;
+    color : $title-color2; // var(--bs-title2-text-emphasis);
+}
+
+.one-banner .content .title-2.qvcstd-banner-title{
+    font-size: pxToRem(20px);
+    @media screen and (min-width: 390px){
+        font-size: pxToRem(24px);
+    }
+    @media screen and (min-width: 768px){
+        font-size: pxToRem(24px);
+    }
+    @media screen and (min-width: 960px){
+        font-size: pxToRem(32px);
+    }
+}
+
+.section-top.qvcstd{
+    .section-take{
+        margin-top:0;
+    }
+    .section-finance .r-custom{
+        margin-bottom: 26px;
+    }
+    .section-finance .title-section{
+        margin-bottom: 70px;
+    }
+}
+
+.qvcstd{
+
+    .qvcstd-feature-block{
+        position: relative;
+        background-color: $bg-color2;
+        border-radius: 18px;
+        margin-right: 27px;
+        @media screen and (min-width: 992px){
+            margin-right: 0;
+        }
+        img{
+            border-top-left-radius: 18px;
+            border-top-right-radius: 18px;
+        }
+        p{
+            font-size: pxToRem(12px);
+            font-weight: 300;
+            color: $dark-color;
+            margin: 0;
+            padding:8px;
+        }
+        &::after{
+            border: 6px solid $primary-color;
+            content: '';
+            position: absolute;
+            top: 27px;
+            left: 27px;
+            right: -27px;
+            bottom: -27px;
+            z-index: -1;
+            border-radius: 18px;
+        }
+    }
+
+    .qvcstd-feature-paragraph{
+        margin-top: 50px;
+        @media screen and (min-width: 992px){
+            margin-top: 0px;
+        }
+        p{
+            padding-left: 0;
+            @media screen and (min-width: 992px){
+                padding-left: 80px;
+            }
+        }
+    }
+
+    .second-paragraph.top-description{
+        margin-top: 24px;
+        @media screen and (min-width: 992px){
+            margin-top: 50px;
+        }
+    }
+
+    .section-header__title{
+        text-align: center !important;
+        line-height: 33px;
+        margin-bottom: 4px !important;
+    }
+
+    .section-header__subtitle{
+        text-align: center !important;
+        border:none !important;
+        line-height: 23px;
+        color: var(--bs-title-text-emphasis)
+    }
+
+    .section-wrapper{
+        padding: 0 ;
+
+        @media screen and (min-width: 768px){
+            padding: 0 30px;
+        }
+        @media screen and (min-width: 960px){
+            padding: 0 40px;
+        }
+        @media screen and (min-width: 1200px){
+            padding: 0 47px;
+        }
+
+        p.top-description{
+            font-size:pxToRem(16px);
+            font-weight: 300;
+            line-height: 23px;
+            color: var(--bs-body1-text-emphasis);
+
+            &.first-paragraph{
+
+                &.section-top{
+                    margin-top: 24px;
+                    @media screen and (min-width: 1200px){
+                        margin-top: 32px;
+                    }
+                }
+
+                img{
+                    float: left;
+                    max-width: 100%;
+                    padding-right: 0px;
+                    padding-bottom: 24px;
+                    @media screen and (min-width: 768px){
+                        max-width: 300px;
+                        padding-right: 24px;
+                        padding-bottom: 0px;
+                    }
+                    @media screen and (min-width: 960px){
+                        padding-right: 35px;
+                    }
+                    @media screen and (min-width: 1200px){
+                        max-width: 470px;
+                        padding-right: 52px;
+                    }
+                }
+
+            }
+
+            &.second-paragraph{
+                float: left;
+                padding-bottom: 34px;
+            }
+        }
+    }
+
+    .row.for-finance > *{
+        padding-right: calc(var(--bs-gutter-x) * 0.29);
+        padding-left: calc(var(--bs-gutter-x) * 0.29);
+    }
+
+    .section-finance .item{
+        height: auto;
+        width: auto;
+    }
+
+    .section-finance .item ul li a{
+        font-weight: 400;
+        font-size: 0.875rem;
+        line-height: 19px;
+        color: #2F3340;
+        &:hover{
+            color: $primary-color;
+        }
+    }
+}
+
+

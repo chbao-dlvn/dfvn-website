@@ -1,0 +1,23 @@
+<?php
+return [
+    'title' => 'Quỹ mở mang lại cho nhà đầu tư lợi ích gì?',
+    'breadcrumb.home' => 'Trang chủ',
+    'breadcrumb.learning_to_invest' => 'Kiến thức đầu tư',
+    'breadcrumb.open_ended_fund_basics' => 'Kiến thức về Quỹ mở',
+    'breadcrumb.open_ended_fund_details' => 'Chi Tiết Cơ Bản Về Quỹ',
+    'section.open_ended_fund_basics' => 'Kiến thức cơ bản về Quỹ',
+    'section.title' => 'QUỸ MỞ MANG LẠI CHO NHÀ ĐẦU TƯ LỢI ÍCH GÌ?',
+    'section.introduction' => 'Đầu tư vào quỹ mở là lựa chọn tốt cho mục tiêu đầu tư và tiết kiệm trong dài hạn nhờ các ưu điểm:',
+    'section.benefit_1' => 'Quản lý đầu tư chuyên nghiệp',
+    'section.benefit_2' => 'Tối ưu hóa lợi nhuận và rủi ro nhờ danh mục đầu tư đa dạng hóa',
+    'section.benefit_3' => 'Thanh khoản cao và linh hoạt',
+    'section.benefit_4' => 'Thông tin minh bạch, bảo vệ quyền lợi NĐT',
+    'section.benefit_5' => 'Phù hợp với mọi khả năng tài chính',
+    'section.benefit_6' => 'Cách tham gia đơn giản, tiết kiệm thời gian',
+    'contact_us' => 'Liên hệ chúng tôi',
+    'menu.what_is_open_ended_fund' => '1. Quỹ mở là gì?',
+    'menu.what_is_benefits_of_open_ended_fund' => '2. Quỹ mở mang lại cho nhà đầu tư lợi ích gì?',
+    'menu.who_is_suitable_for' => '3. Quỹ mở dành cho ai?',
+    'menu.how_is_growth' => '4. Quỹ mở có tiềm năng tăng trưởng như thế nào?',
+    'menu.how_to_invest' => '5. Làm thế nào để đầu tư vào quỹ mở?',
+];

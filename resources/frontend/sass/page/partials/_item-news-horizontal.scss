@@ -1,0 +1,93 @@
+@import "../../variables";
+//@import "../../bootstrap-base";
+
+.item-news-horizontal {
+    margin-bottom: 15px;
+    transition: all 0.3s ease-out;
+    @media screen and (max-width: 500px){
+        margin-bottom: 24px;
+    }
+
+    .flex-grow-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+        gap: 4px;
+    }
+    .card-title {
+        font-weight: 600;
+        font-size: pxToRem(12px);
+        line-height: 17px;
+        color: var(--bs-title2-text-emphasis);
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(14px);
+            line-height: 19px;
+            margin: 8px 0 4px 0;
+        }
+    }
+    .card-title-2 {
+        margin-bottom: 4px;
+        line-height: 19px;
+        a {
+            font-weight: 600;
+            font-size: pxToRem(14px);
+            line-height: 19px;
+            color: var(--bs-secondary-text-emphasis);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            @media screen and (max-width: 500px){
+                font-size: pxToRem(16px);
+                line-height: 20px;
+            }
+        }
+        @media screen and (max-width: 991px){
+            line-height: 10px;
+        }
+        @media screen and (max-width: 500px){
+            line-height: 20px;
+        }
+    }
+    img {
+        max-width: 150px;
+        max-height: 84px;
+        border-radius: 12px;
+        aspect-ratio: 16/9;
+        @media screen and (max-width: 768px){
+            max-width: 100%;
+            height: auto;
+            max-height: unset;
+        }
+    }
+    .publish_at{
+        font-weight: 400;
+        font-size: pxToRem(10px);
+        line-height: 12px;
+        color: var(--bs-calender-text-emphasis);
+        margin-bottom: 0;
+
+        display: flex;
+        justify-content: start;
+        align-items: center;
+
+        @media screen and (max-width: 991px){
+            line-height: 15px;
+        }
+        @media screen and (max-width: 500px){
+            margin-top: 8px;
+            font-size: pxToRem(12px);
+            line-height: 15px;
+        }
+        svg {
+            margin-right: 8px;
+        }
+    }
+    &:hover {
+        .card-title-2 a{
+            color: $primary-color !important;
+        }
+    }
+}

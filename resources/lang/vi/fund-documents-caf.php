@@ -1,0 +1,67 @@
+<?php
+
+return [
+    'title' => 'Quỹ Đầu tư Tăng trưởng DFVN (DFVN-CAF)',
+    'banner_alt_text' => 'DFVN CAPITAL APPRECIATION FUND',
+    'header_image_alt' => 'Bannermanage image',
+
+    'breadcrumb_home' => 'Trang chủ',
+    'breadcrumb_investment_solutions' => 'Giải pháp đầu tư',
+    'breadcrumb_fund_management' => 'Quản lý quỹ',
+    'breadcrumb_dfvn_caf' => 'Quỹ DFVN-CAF',
+    'breadcrumb_fund_documents' => 'Tài liệu Quỹ',
+
+    'caf_title' => 'Quản lý Quỹ CAF',
+    'overview' => 'Thông tin tổng quát',
+    'fund_performance' => 'Hiệu quả hoạt động',
+    'investor_guide' => 'Hướng dẫn giao dịch',
+    'normal_investment' => 'Chương trình Đầu tư Thông Thường',
+    'account_opening' => 'Hồ sơ mở tài khoản',
+    'fund_certificate_trading' => 'Giao dịch Chứng chỉ Quỹ',
+    'sip_scheme' => 'Chương trình đầu tư định kỳ',
+    'fund_documents' => 'Tài liệu Quỹ',
+    'fund_reports' => 'Báo cáo Quỹ',
+
+    'fund_document_title' => 'Tài Liệu Quỹ',
+
+    'category_label' => 'Loại Tài Liệu',
+    'select_all' => '- Tất cả -',
+    'category_publication' => 'Công bố thông tin',
+    'category_forms' => 'Biểu mẫu',
+    'category_guidelines' => 'Hướng dẫn giao dịch',
+    'category_fund_documents' => 'Tài liệu Quỹ',
+    'year_label' => 'Năm',
+    'apply_button' => 'Apply',
+    'search_placeholder' => 'Tìm kiếm',
+    'search_label' => 'Tìm kiếm',
+    'form_title' => 'Danh sách tài liệu Quỹ',
+
+    //dashboard
+    'dashboard' => [
+        'title' => 'CAF Fund Document',
+        'caf_fund_document_name' => 'CAF Fund Document Name',
+        'caf_fund_document_name_english' => 'CAF Fund Document Name',
+        'created_date' => 'CAF Fund Document Date',
+        'caf_fund_document_category' => 'CAF Fund Document Category',
+        'published_year' => 'CAF Fund Document Year',
+        'document_file' => 'CAF Fund Document File',
+        'add_a_new_file' => 'No file chosen',
+        'search_link' => 'URL',
+        'link_text' => 'Văn bản dùng làm liên kết',
+        'url_note' => 'Start typing the title of a piece of content to select it. You can also enter an internal path such as /node/add or an external URL such as http://example.com. Enter <front> to link to the front page.',
+        'published' => 'Published',
+        'author' => 'Author',
+        'revision_log_message' => 'Nhật ký tin nhắn phiên bản',
+        'choose' => 'Choose',
+        'save' => 'Lưu',
+        'cancel' => 'Hủy',
+        'last_saved' => 'Last saved',
+        'not_saved_yet' => 'Not saved yet',
+        'url_alias' => 'URL alias',
+        'promotion_option' => 'Promotion options',
+        'promote' => 'Promoted to front page',
+        'sticky' => 'Sticky at top of lists',
+        'caf_fund_search_link' => 'CAF_FUND_DOCUMENT_SEARCH_LINK'
+    ],
+    'empty_fund_document' => 'Tài liệu hiện không tồn tại, vui lòng quay lại sau.',
+];

@@ -1,0 +1,254 @@
+.page-play {
+    background-image: url("../../images/bg-play.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    @media screen and (max-width: 576px){
+        background-image: url("../../images/bg-wheel-mobile.jpg");
+    }
+    .section{
+        margin: 20px 0;
+    }
+    canvas {
+        background-image: url("../../images/winwheel/wheel-550-bg.png");
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        background-color: transparent;
+    }
+
+    .backdrop-custom {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        background: #00000094;
+        z-index: 9999;
+    }
+    .swap-section-1 {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        text-align: center;
+        @media screen and (max-width: 768px){
+            display: block;
+        }
+        .box-center{
+            text-align: center;
+            margin: auto;
+            position: relative;
+
+            .wheel {
+                margin: auto;
+                position: relative;
+                z-index: 99;
+
+                .logo-center-wheel {
+                    position: absolute;
+                    top: 50%;
+                    right: 50%;
+                    left: 50%;
+                    z-index: 99;
+                    transform: translate(-50%, -50%);
+                    width: 21%;
+                }
+                .arrow-wheel{
+                    position: absolute;
+                    bottom: 83%;
+                    left: 73%;;
+                    z-index: 99;
+                    transform: rotate(-45deg);
+                    width: 18%;
+                    @media screen and (max-width: 767px){
+                        bottom: 83.4%;
+                        left: 64.7%;
+                        width: 15%;
+                    }
+                    @media screen and (max-width: 672px){
+                        bottom: 83.4%;
+                        left: 68.7%;
+                        width: 15%;
+                    }
+                    @media screen and (max-width: 596px){
+                        bottom: 83.4%;
+                        left: 71.7%;
+                        width: 15%;
+                    }
+                    @media screen and (max-width: 526px){
+                        left: 72.7%;
+                    }
+                }
+            }
+            .btn-play-now {
+                width: max-content;
+                margin: auto;
+                transition: all 0.5s;
+                img {
+                    margin: auto;
+                    cursor: pointer;
+                    @media screen and (max-width: 991px){
+                        width: 70%;
+                    }
+                    @media screen and (max-width: 767px){
+                        width: 70%;
+                    }
+                    @media screen and (max-width: 576px){
+                        width: 70%;
+                    }
+                }
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+        }
+        .box-left, .box-right{
+            position: absolute;
+            top: 15%;
+            transition: all 0.5s;
+            @media screen and (max-width: 1399px){
+                width: 28%;
+            }
+            @media screen and (max-width: 1230px){
+                top: 0%;
+            }
+            @media screen and (max-width: 1130px){
+                top: 0%;
+            }
+            @media screen and (max-width: 768px){
+                display: none;
+            }
+        }
+        .box-left {
+            left: 0;
+            @media screen and (min-width: 1200px){
+                left: 10%;
+            }
+            @media screen and (min-width: 1700px){
+                left: 20%;
+            }
+            text-align: left;
+            @media screen and (max-width: 1399px){
+                width: 36%;
+            }
+            @media screen and (max-width: 920px){
+                width: 25%;
+                top: 20%;
+                img{
+                    width: 90%;
+                }
+            }
+
+        }
+        .box-right {
+            right: 0;
+            @media screen and (min-width: 1700px){
+                right: 15%;
+            }
+            text-align: right;
+            @media screen and (max-width: 1065px){
+                img{
+                    width: 90%;
+                }
+            }
+
+            @media screen and (max-width: 920px){
+                top: 20%;
+                img{
+                    width: 76%;
+                }
+            }
+        }
+
+        .box-mobile {
+            display: none;
+            img {
+                width: 100%;
+            }
+            @media screen and (max-width: 768px){
+                display: initial;
+            }
+        }
+    }
+    .swap-section-2 {
+        .title-sqh {
+            margin: auto;
+            width: 56%;
+            @media screen and (max-width: 576px){
+                margin-bottom: 0;
+                width: 100%;
+            }
+        }
+        .title-loot{
+            margin: auto;
+            margin-bottom: 30px;
+            width: 65%;
+        }
+        .swap-trung-thuong {
+            margin-top: 30px;
+            margin-bottom: 100px;
+        }
+        .box-trung-thuong {
+            background-image: url("../../images/bg-trung-thuong.png");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            width: 90%;
+            height: 140px;
+            margin: auto;
+            .swap {
+                transform: translate(0, 100%);
+                @media screen and (max-width: 991px){
+                    transform: translate(0, 30%);
+                }
+                p{
+                    font-family: gff;
+                    font-weight: 400;
+                    font-size: 32px;
+                    letter-spacing: -.01em;
+                    color: #f15a22;
+                    line-height: 42px;
+                    @media screen and (max-width: 1366px){
+                        font-size: 28px;
+                    }
+                    @media screen and (max-width: 991px){
+                        padding: 0 23%;
+                    }
+                    @media screen and (max-width: 767px){
+                        padding: 0 6%;
+                        font-size: 24px;
+                    }
+                    @media screen and (max-width: 576px){
+                        font-size: 17px;
+                        line-height: 30px;
+                    }
+                    span {
+                        font-family: 'gffExtraBold';
+                        font-size: 45px;
+                        @media screen and (max-width: 1366px){
+                            font-size: 26px;
+                        }
+                        @media screen and (max-width: 576px){
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+        }
+        .swap-slide {
+            padding: 0 100px;
+            position: relative;
+            @media screen and (max-width: 576px){
+                padding: 20px 50px;
+            }
+        }
+    }
+    // wheel
+    .sec-2 {
+        @media screen and (max-width: 576px){
+            margin-top: -190px;
+        }
+    }
+    .swiper-button-next, .swiper-button-prev {
+        @media screen and (max-width: 576px){
+            width: 25px;
+            height: 50px;
+        }
+    }
+}

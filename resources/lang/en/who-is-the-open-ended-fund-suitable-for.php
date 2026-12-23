@@ -1,0 +1,23 @@
+<?php
+return [
+    'breadcrumb_title' => 'Breadcrumb',
+    'home' => 'Home',
+    'learning_to_invest' => 'Learning to invest',
+    'open_ended_fund_basics_location' => 'Open-ended fund basics',
+    'open_ended_fund_basics' => 'Open-ended Fund Basics',
+    'detail' => 'Open-ended Fund Basics Detail',
+    'title' => 'WHO IS THE OPEN-ENDED FUND SUITABLE FOR?',
+    'point1' => 'Investors have idle money, want to invest in long term but are busy and have no time to follow market movements.',
+    'point2' => 'Investors want to have professional investment management, ensure investment discipline.',
+    'point3' => 'Investors want to have a diversified portfolio, minimize risks and still maximize profits.',
+    'point4' => 'Investors want a convenient and easy investment form for trading.',
+    'contact_us' => 'CONTACT US',
+    'menu_title' => 'Open-ended Fund Basics Menu',
+    'menu_item1' => '1. What is Open-ended Fund?',
+    'menu_item2' => '2. What is benefits of open-ended fund?',
+    'menu_item2_title' => 'What is benefits of open-ended fund',
+    'menu_item3' => '3. Who is the open-ended fund suitable for?',
+    'menu_item4' => '4. How is a potential open-ended fund growth?',
+    'menu_item4_title' => 'How is a potential open-ended fund growth',
+    'menu_item5' => '5. How to invest in the open-ended fund?',
+];

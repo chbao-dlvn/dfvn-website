@@ -1,0 +1,23 @@
+<?php
+return [
+    'breadcrumb_title' => 'Breadcrumb',
+    'home' => 'Trang chủ',
+    'learning_to_invest' => 'Kiến thức đầu tư',
+    'open_ended_fund_basics_location' => 'Kiến thức về Quỹ mở',
+    'open_ended_fund_basics' => 'Kiến thức cơ bản về Quỹ',
+    'detail' => 'Chi Tiết Cơ Bản Về Quỹ',
+    'title' => 'QUỸ MỞ DÀNH CHO AI?',
+    'point1' => 'NĐT có tiền nhàn rỗi, muốn đầu tư dài hạn nhưng lại bận rộn và không có thời gian theo sát diễn biến thị trường.',
+    'point2' => 'NĐT mong muốn có quản lý đầu tư chuyên nghiệp, đảm bảo kỷ luật đầu tư.',
+    'point3' => 'NĐT mong muốn có danh mục đầu tư đa dạng, giảm thiểu rủi ro mà vẫn tối đa hóa lợi nhuận.',
+    'point4' => 'NĐT mong muốn hình thức đầu tư thuận tiện, dễ dàng cho việc giao dịch.',
+    'contact_us' => 'Liên hệ chúng tôi',
+    'menu_title' => 'Menu Kiến Thức Về Quỹ Mở',
+    'menu_item1' => '1. Quỹ mở là gì?',
+    'menu_item2' => '2. Quỹ mở mang lại cho nhà đầu tư lợi ích gì?',
+    'menu_item2_title' => 'Quỹ mở mang lại cho nhà đầu tư lợi ích gì',
+    'menu_item3' => '3. Quỹ mở dành cho ai?',
+    'menu_item4' => '4. Quỹ mở có tiềm năng tăng trưởng như thế nào?',
+    'menu_item4_title' => 'Quỹ mở có tiềm năng tăng trưởng như thế nào',
+    'menu_item5' => '5. Làm thế nào để đầu tư vào quỹ mở?',
+];

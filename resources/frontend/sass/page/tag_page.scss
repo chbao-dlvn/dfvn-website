@@ -1,0 +1,17 @@
+.content-tags {
+    margin: 34px 0;
+    .swap-items {
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        gap: 24px;
+        @media screen and (max-width: 991px){
+            grid-template-columns: auto auto auto;
+        }
+        @media screen and (max-width: 767px){
+            gap: 12px;
+        }
+        @media screen and (max-width: 500px){
+            grid-template-columns: auto auto;
+        }
+    }
+}

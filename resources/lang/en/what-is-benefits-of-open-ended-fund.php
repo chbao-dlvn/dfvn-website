@@ -1,0 +1,23 @@
+<?php
+return [
+    'title' => 'What is benefits of open-ended fund?',
+    'breadcrumb.home' => 'Home',
+    'breadcrumb.learning_to_invest' => 'Learning to invest',
+    'breadcrumb.open_ended_fund_basics' => 'Open-ended fund basics',
+    'breadcrumb.open_ended_fund_details' => 'Open-ended Fund Basics Detail',
+    'section.open_ended_fund_basics' => 'Open-ended Fund Basics',
+    'section.title' => 'WHAT IS BENEFITS OF OPEN-ENDED FUND?',
+    'section.introduction' => 'Investing in open-ended funds is a good choice for long-term investment and savings purposes thanks to advantages:',
+    'section.benefit_1' => 'Professional investment management',
+    'section.benefit_2' => 'Optimize profits and risks thanks to the diversified portfolio',
+    'section.benefit_3' => 'High liquidity and flexibility',
+    'section.benefit_4' => 'Transparent information, protection of investor interests',
+    'section.benefit_5' => 'Suitable for all financial capabilities',
+    'section.benefit_6' => 'How to participate simply, save time',
+    'contact_us' => 'CONTACT US',
+    'menu.what_is_open_ended_fund' => '1. What is Open-ended Fund?',
+    'menu.what_is_benefits_of_open_ended_fund' => '2. What is benefits of open-ended fund?',
+    'menu.who_is_suitable_for' => '3. Who is the open-ended fund suitable for?',
+    'menu.how_is_growth' => '4. How is a potential open-ended fund growth?',
+    'menu.how_to_invest' => '5. How to invest in the open-ended fund?',
+];

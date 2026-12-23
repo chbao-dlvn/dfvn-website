@@ -1,0 +1,170 @@
+[
+    {
+        "name": "AML",
+        "description": "Phòng chống rửa tiền tiếng Việt"
+    },
+    {
+        "name": "Bản cáo bạch",
+        "description": "Là tài liệu hoặc dữ liệu điện tử công khai những thông tin chính xác, trung thực, khách quan liên quan đến việc chào bán và lưu hành chứng chỉ của quỹ"
+    },
+    {
+        "name": "Ban đại diện Quỹ",
+        "description": "Là những người đại diện cho nhà đầu tư được Đại hội Nhà đầu tư bầu ra để thay mặt nhà đầu tư thực hiện việc giám sát các hoạt động của Quỹ, công ty quản lý quỹ và ngân hàng giám sát"
+    },
+    {
+        "name": "Bản cáo bạch",
+        "description": "Tài liệu cung cấp chính xác, trung thực và khách quan các thông tin về quỹ Mở và các thông tin liên quan đến việc phát hành và giao dịch Chứng Chỉ Quỹ."
+    },
+    {
+        "name": "Cổ tức Quỹ",
+        "description": "Là số lợi nhuận còn lại của Quỹ sau khi trừ đi các chi phí hợp lệ và được Đại hội Nhà đầu tư quyết định chia theo tỷ lệ sở hữu của Nhà đầu tư."
+    },
+    {
+        "name": "Chứng chỉ Quỹ",
+        "description": "Là loại chứng khoán do Công ty quản lý quỹ đại diện cho phát hành, xác nhận quyền và lợi ích hợp pháp của nhà đầu tư đối với tài sản hoặc vốn của Quỹ theo tỷ lệ tương ứng với số đơn vị quỹ của nhà đầu tư đó trong vốn điều lệ của Quỹ."
+    },
+    {
+        "name": "Công ty kiểm toán",
+        "description": "Là công ty kiểm toán độc lập của Quỹ, thực hiện việc kiểm toán hàng năm tài sản của Quỹ và nằm trong Danh sách Công ty kiểm toán được Ủy ban Chứng khoán Nhà nước chấp thuận. Công ty kiểm toán do Đại hội Nhà đầu tư chỉ định."
+    },
+    {
+        "name": "Chương trình Đầu tư Định kỳ (SIP)",
+        "description": "Là chương trình đầu tư mà nhà đầu tư có thể đăng ký để thực hiện hoạt động đầu tư tự động đều đặn định kỳ hàng tháng hoặc hàng quý nhằm thực hiện hoạt động tích lũy dài hạn một cách dễ dàng, thuận tiện nhất."
+    },
+    {
+        "name": "Đơn vị quỹ",
+        "description": "Là vốn điều lệ được chia thành nhiều đơn vị bằng nhau với mệnh giá của đợt phát hành lần đầu là 10.000 đồng/ đơn vị. Mỗi đơn vị đại diện cho phần lợi nhuận và vốn như nhau của Quỹ."
+    },
+    {
+        "name": "Điều lệ quỹ",
+        "description": "Điều lệ tổ chức và hoạt động của quỹ được nhà đầu tư thông qua tại đại hội nhà đầu tư. Điều lệ được soạn thảo phù hợp với các văn bản pháp lý có liên quan tại Việt Nam."
+    },
+    {
+        "name": "Đại hội Nhà đầu tư",
+        "description": "Là đại hội của nhà đầu tư có quyền biểu quyết được tổ chức thường kỳ hoặc bất thường để thông qua các vấn đề quan trọng có liên quan đến Quỹ. Đại hội Nhà đầu tư là cơ quan quyền lực cao nhất của Quỹ"
+    },
+    {
+        "name": "Đại lý phân phối",
+        "description": "Là tổ chức kinh doanh chứng khoán, ngân hàng lưu ký, ngân hàng thương mại, doanh nghiệp bảo hiểm, tổ chức kinh tế khác đã đăng ký hoạt động phân phối chứng chỉ quỹ mở và được công ty quản lý quỹ chỉ định thực hiện phân phối chứng chỉ quỹ cho quỹ"
+    },
+    {
+        "name": "Giá trị tài sản ròng của quỹ (NAV)",
+        "description": "Là tổng giá trị các tài sản và các khoản đầu tư của Quỹ trừ đi tổng giá trị nợ phải trả của Quỹ tại thời điểm định giá."
+    },
+    {
+        "name": "HNX",
+        "description": "Sở Giao dịch Chứng khoán Hà Nội"
+    },
+    {
+        "name": "HSX",
+        "description": "Sở Giao dịch chứng khoán TP.HCM."
+    },
+    {
+        "name": "IPO",
+        "description": "Là lần phát hành lần đầu ra công chúng tức là khi đơn vị quỹ được chào bán công khai ra công chúng lần đầu tiên"
+    },
+    {
+        "name": "KYC",
+        "description": "Nhận biết và tìm hiểu khách hàng."
+    },
+    {
+        "name": "Lệnh bán được chấp nhận",
+        "description": "Lệnh bán của người sở hữu đơn vị quỹ được chấp nhận để thực hiện sau khi số lượng đơn vị quỹ đặt bán được xác nhận sở hữu bởi người sở hữu đơn vị quỹ đó."
+    },
+    {
+        "name": "Lệnh chuyển đổi quỹ được chấp nhận",
+        "description": "Lệnh chuyển đổi quỹ của người sở hữu đơn vị quỹ được chấp nhận để thực hiện sau khi số lượng đơn vị quỹ sẽ bán được xác nhận sở hữu bởi người sở hữu đơn vị quỹ đó."
+    },
+    {
+        "name": "Lệnh chuyển nhượng được chấp nhận",
+        "description": "Lệnh chuyển nhượng của người sở hữu đơn vị quỹ được chấp nhận để thực hiện."
+    },
+    {
+        "name": "Lệnh mua được chấp nhận",
+        "description": "Lệnh mua của nhà đầu tư được chấp nhận để thực hiện sau khi hồ sơ đăng ký mua được chấp nhận và tiền mua được xác nhận đã nhận được."
+    },
+    {
+        "name": "Nhà đầu tư",
+        "description": "Là cá nhân, tổ chức trong nước và nước ngoài nắm giữ chứng chỉ quỹ"
+    },
+    {
+        "name": "Ngân hàng giám sát",
+        "description": "Là ngân hàng thành lập theo giấy phép được cấp bởi Ngân hàng Nhà nước Việt Nam và Giấy chứng nhận đăng ký hoạt động lưu ký chứng khoán được cấp bởi Uỷ Ban Chứng khoán Nhà nước, thực hiện các nghiệp vụ: bảo quản, lưu ký các chứng khoán, các hợp đồng kinh tế, các chứng từ có liên quan đến tài sản của Quỹ, đồng thời giám sát hoạt động của Quỹ. Ngân hàng giám sát do Đại hội nhà đầu tư chỉ định"
+    },
+    {
+        "name": "Ngân hàng lưu ký",
+        "description": "Ngân hàng thực hiện việc bảo quản và lưu ký chứng khoán, hợp đồng kinh tế, tài liệu liên quan đến tài sản của Quỹ, ngoài việc giám sát các hoạt động của Quỹ. Ngân hàng giám sát sẽ được chỉ định bởi Đại hội đồng các nhà đầu tư"
+    },
+    {
+        "name": "Ngày Định Giá",
+        "description": "Ngày mà công ty quản lý quỹ xác định giá trị tài sản ròng trên một đơn vị chứng chỉ Quỹ (NAV)"
+    },
+    {
+        "name": "Năm tài chính",
+        "description": "Giai đoạn 12 tháng bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 của năm. Năm tài chính đầu tiên của Quỹ bắt đầu từ ngày UBCKNN cấp giấy phép thành lập của Quỹ đó đến hết ngày 31 tháng 12 của năm đó, trừ khi thời gian còn lại của năm đầu tiên ít hơn 3 tháng, trong trường hợp đó, năm tài chính đầu tiên sẽ kết thúc vào ngày 31/12 của năm sau"
+    },
+    {
+        "name": "Ngày giao dịch",
+        "description": "Là ngày định giá mà công ty quản lý quỹ, thay mặt quỹ, phát hành và mua lại chứng chỉ quỹ."
+    },
+    {
+        "name": "Ngày chốt danh sách",
+        "description": "Ngày mà các người sở hữu đơn vị quỹ được ghi nhận trên sổ đăng ký được xem là đủ điều kiện tham dự đại hội nhà đầu tư, nhận cổ tức và các hoạt động khác của quỹ"
+    },
+    {
+        "name": "Ngày làm việc",
+        "description": "Ngày thị trường chứng khoán mở cửa giao dịch tại Việt Nam"
+    },
+    {
+        "name": "Người sở hữu đơn vị quỹ",
+        "description": "Nhà đầu tư được đăng ký là người sở hữu đơn vị quỹ trong sổ đăng ký."
+    },
+    {
+        "name": "Phí quản lý quỹ",
+        "description": "Là phí phải trả cho công ty quản lý quỹ cung cấp dịch vụ quản lý quỹ đã được quy định tại Bản cáo bạch"
+    },
+    {
+        "name": "Quỹ đóng (quỹ đầu tư chứng khoán dạng đóng)",
+        "description": "Là quỹ đại chúng được góp vốn bởi nhiều nhà đầu tư có cùng mục tiêu đầu tư và chứng chỉ quỹ đã chào bán ra công chúng không được mua lại theo yêu cầu của nhà đầu tư trước khi kết thúc thời gian hoạt động hoặc giải thể."
+    },
+    {
+        "name": "Quỹ mở (quỹ đầu tư chứng khoán dạng mở)",
+        "description": "Là quỹ đại chúng được góp vốn bởi nhiều nhà đầu tư có cùng mục tiêu đầu tư, được quản lí chuyên nghiệp bởi một Công ty Quản lý Quỹ và không giới hạn về mặt thời hạn và số lượng các nhà đầu tư tham gia. Quỹ mở cho phép nhà đầu tư bán lại chứng chỉ quỹ theo Giá trị Tài sản ròng (NAV) vào bất kì ngày giao dịch nào của quỹ."
+    },
+    {
+        "name": "Quỹ đại chúng",
+        "description": "Là quỹ đầu tư chứng khoán thực hiện chào bán chứng chỉ quỹ ra công chúng."
+    },
+    {
+        "name": "Quỹ thành viên",
+        "description": "Là quỹ đầu tư chứng khoán có số thành viên tham gia góp vốn không vượt quá ba mươi thành viên và chỉ bao gồm thành viên là pháp nhân."
+    },
+    {
+        "name": "Sổ đăng ký",
+        "description": "Tài liệu ghi nhận thông tin về mỗi người sở hữu đơn vị quỹ"
+    },
+    {
+        "name": "Thời điểm đóng sổ lệnh",
+        "description": "Là thời điểm cuối cùng mà đại lý phân phối/đại lý ký danh nhận lệnh giao dịch từ nhà đầu tư để thực hiện trong ngày giao dịch chứng chỉ quỹ."
+    },
+    {
+        "name": "Tin nổi bật",
+        "description": ""
+    },
+    {
+        "name": "Vốn điều lệ",
+        "description": "Tổng số vốn của quỹ do tất cả các nhà đầu tư góp trong đợt chào bán chứng chỉ quỹ lần đầu ra công chúng."
+    },
+    {
+        "name": "VN Index",
+        "description": "Chỉ số chứng khoán của toàn thị trường của HSX."
+    },
+    {
+        "name": "VN100 Index",
+        "description": "Chỉ số chứng khoán bao gồm 100 cổ phiếu có vốn hóa lớn nhất và thanh khoản cao trên sàn HSX"
+    },
+    {
+        "name": "VN30 Index",
+        "description": "Chỉ số chứng khoán bao gồm 30 cổ phiếu có vốn hóa lớn nhất và thanh khoản cao trên sàn HSX."
+    }
+]

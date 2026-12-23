@@ -1,0 +1,42 @@
+@use "sass:math";
+$font-size-base: 1rem;
+$font-size-px-base: 16px; //px
+$font-primary: 'Inter', sans-serif;
+$font-primary-second: 'Raleway', sans-serif;
+$font-family-base: $font-primary !default;
+
+$input-border-color: #fff;
+
+//Daichi Life Colors
+$primary-color: #DE181F;
+$secondary-color: #2F3340;
+$dark-color: #000000;
+$white-color: #ffffff;
+$white-color2: #FFF9F9;
+$title-color: #575F76;
+$label-color: #43495B;
+$line-gray-color: #D0CDC3;
+$calender-color: #40455A;
+$border-color: #D2A143;
+$border-dashed-color: #B6B6B6;
+$border-menu-color: #E1E1E1;
+$border-menu-product-color: #FADCD9;
+$title-color2 : #717A97;
+
+$bg-color: #FBFAF9;
+$bg-color2: #F7F4EF;
+$bg-color3: #FCF3F2;
+$bg-color4: #B5AC9C;
+
+// Màu be: beige
+$be_light: #F1E8DD;
+$be_light2: #D6CDBC;
+$be_dark: #B5AC9C;
+
+// End of Daichi Life colors
+
+$color-mode-type: data;
+
+@function pxToRem($pxValue) {
+    @return math.div($pxValue, $font-size-px-base) * 1rem;
+}

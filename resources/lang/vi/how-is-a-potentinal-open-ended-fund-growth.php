@@ -1,0 +1,20 @@
+<?php
+return [
+    'title' => 'Quỹ Mở Có Tiềm Năng Tăng Trưởng Như Thế Nào?',
+    'breadcrumb_home' => 'Trang chủ',
+    'breadcrumb_learning_to_invest' => 'Kiến thức đầu tư',
+    'breadcrumb_open_ended_fund_basics' => 'Kiến thức về Quỹ mở',
+    'breadcrumb_open_ended_fund_basics_detail' => 'Chi Tiết Cơ Bản Về Quỹ',
+    'section_title' => 'Kiến thức cơ bản về Quỹ',
+    'section_question' => 'QUỸ MỞ CÓ TIỀM NĂNG TĂNG TRƯỞNG NHƯ THẾ NÀO?',
+    'section_paragraph_1' => 'Một số NĐT cá nhân có xu hướng ưa thích các hình thức đầu tư ngắn hạn và thiên về tìm lợi nhuận trong ngắn hạn. Chính vì thế, mà các NĐT sẵn sàng chấp nhận rủi ro rất cao để đầu cơ và lướt sóng chứng khoán, vàng, tiền tệ, bất động sản. Hoặc có những NĐT chọn giải pháp an toàn như gửi ngân hàng với lãi suất thấp. Những hình thức đó được ưa chuộng hơn là chọn những cách thức đầu tư có tính ổn định và hiệu quả trong dài hạn như việc bỏ tiền vào các quỹ mở mặc dù lợi nhuận của loại hình này không hề thấp.',
+    'section_paragraph_2' => 'Theo ghi nhận của DFVN, TTCK Việt Nam đã có những bước phát triển ổn định và bền vững hơn kể từ 2012; Quỹ mở đầu tiên xuất hiện ở Việt Nam 1 năm sau đó vào 2013. Từ đó đến nay, giá trị mà các công ty quản lý quỹ mang lại cho Nhà đầu tư thông qua sản phẩm quỹ mở là rất đáng ghi nhận, trong bối cảnh TTCK Việt Nam nhiều tiềm năng, nhưng khá biến động trong ngắn hạn và nhu cầu đầu tư của khách hàng tiềm năng là rất lớn, hầu như chưa được đáp ứng.',
+    'section_paragraph_3' => 'Tính đến cuối tháng 6 năm 2019, thị trường có 28 quỹ mở đang hoạt động với tổng giá trị tài sản đạt 17.810 tỷ đồng – chiếm khoảng 0,3% GDP. Tại các nước phát triển thì tỷ lệ này là trên 30%.',
+    'contact_us' => 'Liên hệ chúng tôi',
+    'open_ended_fund_menu_title' => 'Open-ended Fund Basics Menu',
+    'open_ended_fund_menu_item_1' => '1. Quỹ mở là gì?',
+    'open_ended_fund_menu_item_2' => '2. Quỹ mở mang lại cho nhà đầu tư lợi ích gì?',
+    'open_ended_fund_menu_item_3' => '3. Quỹ mở dành cho ai?',
+    'open_ended_fund_menu_item_4' => '4. Quỹ mở có tiềm năng tăng trưởng như thế nào?',
+    'open_ended_fund_menu_item_5' => '5. Làm thế nào để đầu tư vào quỹ mở?',
+];

@@ -1,0 +1,37 @@
+@import "one-banner";
+@import "../../variables";
+
+.slide-banner {
+    .swiper-pagination-banner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+    }
+    .swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+        margin: 0 15px !important;
+    }
+    .swiper-pagination-bullet-active {
+        position: relative;
+        width: 22px;
+        height: 22px;
+        background: #fff;
+        opacity: 1;
+        border: 2px solid #B5AC9C;
+        margin: 0 !important;
+        &:before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #B5AC9C;
+            opacity: 1;
+        }
+    }
+}

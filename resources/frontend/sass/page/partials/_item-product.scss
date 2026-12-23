@@ -1,0 +1,139 @@
+@import "../../variables";
+
+.item-product {
+    background: $white-color;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 24px !important;
+    border: 0 !important;
+    transition: 0.3s all linear;
+    min-height: 395px;
+    //@media screen and (max-width: 500px){
+    //    height: 420px;
+    //}
+    img {
+        border-radius: 24px 24px 0 0;
+        @media screen and (max-width: 500px){
+            width: auto;
+            height: 175px;
+        }
+        @media screen and (max-width: 360px){
+            width: auto;
+            height: auto;
+        }
+    }
+    .card-body {
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+
+        @media screen and (min-width: 768px){
+            height: 230px;
+        }
+        @media screen and (max-width: 500px){
+            padding: 16px 24px 24px;
+        }
+        .card-title {
+            font-weight: 600;
+            font-size: pxToRem(12px);
+            line-height: 19px;
+            color: $title-color2;//var(--bs-title2-text-emphasis);
+            margin-bottom: 4px;
+            @media screen and (max-width: 500px){
+                font-weight: 500;
+                line-height: 20px;
+                font-size: pxToRem(14px);
+                margin-bottom: 0;
+            }
+        }
+        .card-title-2 {
+            font-weight: 600;
+            font-size: pxToRem(18px);
+            line-height: 23px;
+            margin-top: 4px;
+            color: $secondary-color; //var(--bs-secondary-text-emphasis);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-height: 46px;
+            @media screen and (max-width: 991px){
+                margin-bottom: 10px;
+            }
+            @media screen and (max-width: 500px){
+                font-size: pxToRem(20px);
+                line-height: 26px;
+                margin-top: 8px;
+                margin-bottom: 20px;
+            }
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+            flex: 1;
+            @media screen and (max-width: 768px){
+                padding-left: 20px;
+            }
+            li {
+                font-weight: 300;
+                font-size: pxToRem(14px);
+                line-height: 19px;
+                color: $secondary-color;//var(--bs-secondary-text-emphasis);
+                position: relative;
+                @media screen and (max-width: 500px){
+                    font-size: pxToRem(14px);
+                    line-height: 18px;
+                }
+            }
+        }
+        .desc {
+            color: $secondary-color; //var(--bs-secondary-text-emphasis);
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 300;
+            line-height: 19px;
+        }
+        .btn-link {
+            font-weight: 300;
+            font-size: pxToRem(12px);
+            line-height: 17px;
+            display: flex;
+            align-items: center;
+            color: $title-color2;//var(--bs-title2-text-emphasis);
+            text-decoration: none;
+            @media screen and (max-width: 500px){
+                line-height: 19px;
+            }
+            svg {
+                margin-left: 8px;
+            }
+        }
+        .card-footer {
+            display: contents;
+        }
+    }
+    &:hover {
+        box-shadow: 0 15px 20px rgba(0, 0, 0, 0.05);
+        .card-img-top {
+            border-bottom: 5px solid $primary-color;
+            margin-bottom: -5px;
+        }
+        .btn-link {
+            svg path {
+                fill: $primary-color;
+                stroke: $primary-color;
+            }
+        }
+    }
+}
+.item-product.box-quy {
+    min-height: 360px;
+    .card-body {
+        padding: 18px 16px;
+    }
+    @media screen and (max-width: 500px){
+        min-height: 355px;
+        height: 355px;
+    }
+}

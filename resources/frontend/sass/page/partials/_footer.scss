@@ -1,0 +1,335 @@
+@import "../../variables";
+//footer
+footer {
+
+    .content-f {
+        background: #fbf7f4;
+    }
+    .container {
+        @media screen and (max-width: 500px){
+            padding: 0 25px;
+        }
+    }
+    .f-logo-1 {
+        @media screen and (max-width: 991px){
+            text-align: center;
+            margin-bottom: 15px;
+        }
+    }
+
+    .f-logo {
+        @media screen and (max-width: 500px){
+            margin-bottom: 40px;
+        }
+    }
+    .f-swap {
+        @media screen and (max-width: 500px){
+            margin-bottom: 32px;
+        }
+    }
+    .swap-logo {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: flex-end;
+        padding: 0;
+        gap: 12px;
+        @media screen and (max-width: 991px){
+            justify-content: start;
+        }
+        @media screen and (max-width: 500px){
+            gap: 16px;
+            justify-content: center;
+        }
+
+    }
+    .connect-logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        gap: 5px;
+        font-weight: 400;
+        font-size: pxToRem(8px);
+        line-height: 10px;
+        color: $secondary-color; //var(--bs-secondary-text-emphasis);
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(10px);
+            line-height: 12px;
+        }
+        &:nth-child(1){
+            width: 64px;
+            @media screen and (max-width: 500px){
+                width: 79px;
+            }
+        }
+        &:nth-child(2){
+            width: 66px;
+            @media screen and (max-width: 500px){
+                width: 79px;
+            }
+        }
+        &:nth-child(3){
+            width: 45px;
+            @media screen and (max-width: 500px){
+                width: 79px;
+                img {
+                    width: 70%;
+                }
+            }
+        }
+
+        &__box{
+            display:flex;
+            flex-direction: column;
+            justify-content:center;
+            align-items:center;
+            background-color: #FFFFFF;
+            border-radius: 8px;
+            width: 40px;
+            height: 40px;
+            @media screen and (max-width: 500px){
+                width: 60px;
+                height: 60px;
+            }
+
+            svg{
+                max-width: 38px;
+            }
+        }
+    }
+
+    .f-first {
+        border-bottom: 1px solid #F2EAE3;
+    }
+    .f-secondary {
+        margin-top: 40px;
+        @media screen and (max-width: 991px){
+            margin-top: 25px;
+        }
+        @media screen and (max-width: 500px){
+            margin-top: 32px;
+        }
+    }
+
+    .title-f {
+        font-weight: 500;
+        font-size: pxToRem(12px);
+        line-height: 17px;
+        color: $secondary-color;//var(--bs-secondary-text-emphasis);
+        margin-bottom: 14px;
+        @media screen and (max-width: 500px){
+            margin-bottom: 24px;
+            font-size: pxToRem(15px);
+            line-height: 19px;
+        }
+        a {
+            &:hover {
+                svg path {
+                    stroke: $primary-color
+                }
+            }
+        }
+    }
+    .row:not(:last-child) {
+        padding: 40px 0;
+        @media screen and (max-width: 991px){
+            padding: 10px 0;
+        }
+        @media screen and (max-width: 500px){
+            padding: 0;
+        }
+    }
+    .f-link {
+        font-weight: 300;
+        font-size: pxToRem(12px);
+        line-height: 17px;
+        color: #2F3340;
+        margin-bottom: 8px;
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(16px);
+            line-height: 20px;
+        }
+        b{
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+    }
+
+    ul {
+        padding-left: 0;
+        @media screen and (max-width: 991px){
+            margin-bottom: 0;
+        }
+        li {
+            list-style: none;
+            a {
+                font-weight: 300;
+                font-size: pxToRem(16px);
+                line-height: 25px;
+                color: #2F3340;
+                @media screen and (max-width: 500px){
+                    line-height: 20px;
+                }
+            }
+        }
+    }
+    ul.ul-info {
+        @media screen and (max-width: 500px){
+            margin-bottom: 0;
+        }
+    }
+    .mt-40 {
+        @media screen and (max-width: 500px){
+            margin-top: 40px;
+        }
+    }
+    .visible {
+        visibility: hidden;
+        opacity: 0;
+        @media screen and (max-width: 500px){
+            display: none;
+        }
+    }
+    .f-bottom {
+        .f-b-link {
+            font-weight: 400;
+            font-size: pxToRem(12px);
+            line-height: 17px;
+            color: #2F3340;
+            @media screen and (max-width: 500px){
+                font-size: pxToRem(15px);
+                line-height: 23px;
+            }
+        }
+
+        span.mx-0 {
+            font-weight: 400;
+            font-size: pxToRem(14px);
+            line-height: 19px;
+            color: $line-gray-color;
+        }
+    }
+    .copyright {
+        font-weight: 300;
+        font-size: pxToRem(12px);
+        line-height: 17px;
+        color: #2F3340;
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(15px);
+            line-height: 23px;
+        }
+        b{
+            font-weight: 600;
+        }
+    }
+    .r-1 {
+        gap: 29px;
+    }
+    .c-2-main {
+        gap: 24px;
+        @media screen and (min-width: 820px) and (max-width: 1025px){
+            gap: 12px;
+        }
+    }
+    .me-5-custom {
+        margin-right: 30px;
+        width: 100%;
+    }
+    .b-footer {
+        background: #F7F4EF;
+        padding: 10px 0;
+        margin-top: 23px;
+        @media screen and (max-width: 500px){
+            margin-top: 0;
+        }
+        p {
+            margin-bottom: 0;
+        }
+    }
+    .c-mobile {
+        @media screen and (max-width: 500px){
+            margin-bottom: 24px;
+        }
+        .w-100-custom{
+            width: 100%;
+            @media screen and (min-width: 768px) and (max-width: 991px){
+                width: 50%;
+                float: right;
+                padding-left: 12px;
+            }
+        }
+    }
+    .c-custom {
+        @media screen and (min-width: 768px) and (max-width: 991px){
+            padding-left: 15px;
+        }
+    }
+    .bottom-f {
+        @media screen and (max-width: 991px){
+            text-align: center;
+        }
+    }
+    .m-c1-custom {
+        @media screen and (max-width: 991px){
+            margin-bottom: 24px;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        @media screen and (max-width: 500px){
+           margin-bottom: 40px;
+        }
+    }
+    .m-c11-custom{
+        @media screen and (min-width: 425px) and (max-width: 991px){
+            text-align: left;
+        }
+    }
+    .logo-box-custom {
+        @media screen and (min-width: 425px) and (max-width: 991px){
+            overflow: hidden;
+        }
+    }
+    .m-c2-custom {
+        @media screen and (max-width: 991px){
+            width: 50%;
+            float: left;
+        }
+        @media screen and (max-width: 575px){
+            width: 100%;
+        }
+    }
+    .visible.title-f{
+        @media screen and (max-width: 991px){
+            margin-bottom: 0;
+            display: none;
+        }
+    }
+    .title-custom {
+        margin-top: 30px;
+        @media screen and (max-width: 500px){
+            margin-top: 40px;
+        }
+    }
+    .custom-1 {
+        &:hover {
+            svg path { stroke: #1877F2;}
+        }
+    }.custom-2 {
+        &:hover {
+            svg path { stroke: #1877F2;}
+        }
+    }.custom-3 {
+        &:hover {
+            svg path { stroke: #DE181F;}
+        }
+    }.custom-4 {
+        &:hover {
+            svg path { fill: #0078D4}
+        }
+    }
+    @media screen and (min-width: 1800px) {
+        .img-f-1440 {display: none !important;}
+        .img-f-1920 {display: block !important;}
+    }
+}

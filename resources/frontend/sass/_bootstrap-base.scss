@@ -1,0 +1,291 @@
+// 1. Include functions first (so you can manipulate colors, SVGs, calc, etc)
+@import "bootstrap/scss/functions";
+@import "variables";
+
+// 2. Include any default variable overrides here
+$enable-dark-mode: true;
+$enable-cssgrid: true;
+
+// 3. Include remainder of required Bootstrap stylesheets (including any separate color mode stylesheets)
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+
+$theme-colors-text: (
+    "primary": #DE181F,
+    "secondary": #2F3340,
+    "title": #575F76,
+    "label": #43495B,
+    "title2": #717A97,
+    "calender": #40455A,
+    "body1" : #606579,
+    "secondary-revert": #FFFFFF,
+);
+
+$theme-colors-text-dark: (
+    "primary": #DE181F,
+    "secondary": #FFFFFF,
+    "title": #FFFFFF,
+    "label": #FFFFFF,
+    "title2": #FFFFFF,
+    "calender": #FFFFFF,
+    "body1" : #FFFFFF,
+    "secondary-revert": #2F3340,
+);
+
+// 4. Include any default map overrides here
+// Add a custom color to $theme-colors
+
+//$secondary-text-emphasis-dark: #FFFFFF;
+//$info-text-emphasis-dark: #FFFFFF;
+//$label-text-emphasis-dark: #FFFFFF;
+
+// 5. Include remainder of required parts
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/root";
+
+[data-bs-theme="light"] {
+
+    .bg-color-0{
+        background-color: #F7F4EF;
+    }
+
+    .bg-color-1{
+        background-color: #FFFFFF;
+    }
+    .bg-color-2.on-top, .bg-color-2.on-scroll{
+        background-color: #FFFFFF;
+    }
+    .bg-color-3{
+        background: #FBFAF9;
+    }
+
+    .connect-swap .connect-btn .media.media1{
+        background-color: transparent;
+    }
+    .connect-swap .connect-btn .media.connect{
+        background: linear-gradient(0deg, #F7F4EF, #F7F4EF);
+    }
+
+    .item-news .publish_at svg path, .item-news-horizontal .publish_at svg path{
+        fill: #606579;
+    }
+
+    .primary-fill *{
+        fill: #DE181F;
+    }
+
+    path.primary{
+        fill: #DE181F;
+    }
+
+    path.primary-revert{
+        fill: #FFFFFF;
+    }
+
+    path.logo-slogan{
+        fill: #5B5B5C;
+    }
+
+    .icon-search{
+        *{
+            fill: #707996;
+        }
+    }
+
+    .calender-svg-icon{
+        svg path{
+            fill: #606579;
+        }
+    }
+
+    .svg-secondary-fill{
+        svg path {
+            fill: $secondary-color;
+        }
+    }
+
+    .svg-secondary-stroke{
+        svg path {
+            stroke: $secondary-color;
+        }
+    }
+
+    .svg-title-stroke{
+        svg path {
+            stroke: #575F76;
+        }
+    }
+
+    .svg-title-fill-stroke{
+        svg path:first-child {
+            fill: #575F76;
+        }
+
+        svg path:last-child {
+            stroke: #575F76;
+        }
+    }
+
+    .svg-black-stroke{
+        svg path{
+            stroke: #000000;
+        }
+    }
+
+    .svg-black-fill{
+        svg{
+            fill: #000000;
+        }
+    }
+
+    @media screen and (max-width: 991px){
+        .transparent-desktop1{
+            background: #FBFAF9;
+        }
+    }
+
+    .switch-background{
+        background-color: #F8F8F8 !important;
+        @media screen and (min-width: 768px) {
+            background-color: transparent !important;
+        }
+    }
+}
+
+[data-bs-theme="dark"] {
+
+    .bg-color-0{
+        background-color: #232734;
+    }
+
+    .bg-color-1{
+        background-color: #232734;
+    }
+    .bg-color-2.on-top, .bg-color-2.on-scroll{
+        background-color: #1A1D28;
+    }
+    .bg-color-3{
+        background: #1A1D28 !important;
+    }
+
+    .connect-swap .connect-btn .media-1,  .connect-swap .connect-btn .media.connect{
+        background: #232734;
+    }
+
+    .item-news .publish_at svg path, .item-news-horizontal .publish_at svg path{
+        fill: #FFFFFF;
+    }
+
+    .primary-fill *{
+        fill: #FFFFFF;
+    }
+
+    path.primary{
+        fill: #FFFFFF;
+    }
+
+    path.primary-revert{
+        fill: #DE181F;
+    }
+
+    path.logo-slogan{
+        fill: #FFFFFF;
+    }
+
+    .icon-search{
+        *{
+            fill: #FFFFFF;
+        }
+    }
+
+    .calender-svg-icon{
+        svg path{
+            fill: #FFFFFF;
+        }
+    }
+
+    .svg-secondary-fill{
+        svg path {
+            fill: #FFFFFF;
+        }
+    }
+
+    .svg-secondary-stroke{
+        svg path {
+            stroke: #FFFFFF;
+        }
+    }
+
+    .svg-title-fill-stroke{
+        svg path:first-child {
+            fill: #FFFFFF;
+        }
+
+        svg path:last-child {
+            stroke: #FFFFFF;
+        }
+    }
+
+    .svg-title-stroke{
+        svg path {
+            stroke: #FFFFFF;
+        }
+    }
+
+    .svg-black-stroke{
+        svg path{
+            stroke: #FFFFFF;
+        }
+    }
+
+    input[type="text"]{
+        background-color: #FFFFFF;
+    }
+
+    .form-check-input{
+        --bs-form-check-bg: #FFF;
+    }
+
+    .svg-all-white{
+        path{
+            stroke: #FFFFFF;
+        }
+    }
+
+    .svg-black-fill{
+        svg{
+            fill: #FFFFFF;
+        }
+    }
+
+    @media screen and (max-width: 991px) {
+        .transparent-desktop1{
+            background: #1A1D28;
+        }
+    }
+
+    .switch-background{
+        background-color: #232734 !important;
+        @media screen and (min-width: 768px) {
+            background-color: transparent;
+        }
+    }
+}
+
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/helpers";
+@import "bootstrap/scss/nav";
+
+// 7. Optionally include utilities API last to generate classes based on the Sass map in `_utilities.scss`
+@import "bootstrap/scss/utilities/api";
+
+//8 use for all page, such as : Languages
+@import "bootstrap/scss/dropdown";
+
+

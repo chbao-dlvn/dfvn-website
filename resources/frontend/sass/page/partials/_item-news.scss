@@ -1,0 +1,81 @@
+@import "../../variables";
+
+.item-news {
+    border: 0 !important;
+    background: transparent;
+    transition: all 0.3s linear;
+
+    @media screen and (max-width: 500px){
+        margin-bottom: 16px;
+    }
+    .card-body {
+        padding: 0;
+    }
+    img {
+        border-radius: 12px;
+        aspect-ratio: 16/9;
+    }
+    .card-title {
+        font-weight: 600;
+        font-size: pxToRem(12px);
+        line-height: 17px;
+        margin-top: 18px;
+        margin-bottom: 6px;
+        color: var(--bs-title2-text-emphasis);//var(--bs-title2-text-emphasis);
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(16px);
+            line-height: 20px;
+            margin-top: 16px;
+            margin-bottom: 8px;
+        }
+    }
+    .card-title-2 {
+        margin-bottom: 6px;
+        line-height: 0;
+        @media screen and (max-width: 500px){
+            margin-bottom: 8px;
+        }
+        a {
+            font-weight: 600;
+            font-size: pxToRem(14px);
+            line-height: 19px;
+            color: var(--bs-secondary-text-emphasis);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            @media screen and (max-width: 500px){
+                font-size: pxToRem(18px);
+                line-height: 24px;
+            }
+        }
+    }
+    .publish_at{
+        font-weight: 400;
+        font-size: pxToRem(10px);
+        line-height: 12px;
+        color: var(--bs-calender-text-emphasis);//var(--bs-calender-text-emphasis);
+        margin-bottom: 0;
+
+        display: flex;
+        justify-content: start;
+        align-items: center;
+
+        @media screen and (max-width: 500px){
+            font-size: pxToRem(14px);
+            line-height: 17px;
+        }
+        svg {
+            margin-right: 8px;
+        }
+        span{
+            height: 11px;
+        }
+    }
+    &:hover {
+        .card-title-2 a{
+            color: $primary-color !important;
+        }
+    }
+}

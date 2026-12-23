@@ -1,0 +1,67 @@
+<?php
+
+return [
+    'title' => 'DFVN Capital Appreciation Fund (DFVN-CAF)',
+    'banner_alt_text' => 'DFVN CAPITAL APPRECIATION FUND',
+    'header_image_alt' => 'Bannermanage image',
+
+    'breadcrumb_home' => 'Home',
+    'breadcrumb_investment_solutions' => 'Investment solutions',
+    'breadcrumb_fund_management' => 'Fund management',
+    'breadcrumb_dfvn_caf' => 'DFVN Capital Appreciation Fund',
+    'breadcrumb_fund_documents' => 'Fund documents',
+
+    'caf_title' => 'Fund Management CAF',
+    'overview' => 'Fund overview',
+    'fund_performance' => 'Fund performance',
+    'investor_guide' => 'Investor guide',
+    'normal_investment' => 'Normal Investment Scheme',
+    'account_opening' => 'Opening account',
+    'fund_certificate_trading' => 'Trading guide',
+    'sip_scheme' => 'SIP Scheme',
+    'fund_documents' => 'Fund documents',
+    'fund_reports' => 'Fund reports',
+
+    'fund_document_title' => 'Fund Documents',
+
+    'category_label' => 'Category',
+    'select_all' => '- Any -',
+    'category_publication' => 'Information Disclosure',
+    'category_forms' => 'Forms',
+    'category_guidelines' => 'Investor Guide',
+    'category_fund_documents' => 'Fund Docs',
+    'year_label' => 'Year',
+    'apply_button' => 'Apply',
+    'search_placeholder' => 'Search',
+    'search_label' => 'Search',
+    'form_title' => 'Danh sách tài liệu Quỹ',
+
+    // backend area
+    'dashboard' => [
+        'title' => 'CAF Fund Document',
+        'caf_fund_document_name' => 'CAF Fund Document Name',
+        'caf_fund_document_name_english' => 'CAF Fund Document Name',
+        'created_date' => 'CAF Fund Document Date',
+        'caf_fund_document_category' => 'CAF Fund Document Category',
+        'published_year' => 'CAF Fund Document Year',
+        'document_file' => 'CAF Fund Document File',
+        'add_a_new_file' => 'No file chosen',
+        'search_link' => 'URL',
+        'link_text' => 'Văn bản dùng làm liên kết',
+        'url_note' => 'Start typing the title of a piece of content to select it. You can also enter an internal path such as /node/add or an external URL such as http://example.com. Enter <front> to link to the front page.',
+        'published' => 'Published',
+        'author' => 'Author',
+        'revision_log_message' => 'Nhật ký tin nhắn phiên bản',
+        'choose' => 'Choose',
+        'save' => 'Lưu',
+        'cancel' => 'Hủy',
+        'last_saved' => 'Last saved',
+        'not_saved_yet' => 'Not saved yet',
+        'url_alias' => 'URL alias',
+        'promotion_option' => 'Promotion options',
+        'promote' => 'Promoted to front page',
+        'sticky' => 'Sticky at top of lists',
+        'caf_fund_search_link' => 'CAF_FUND_DOCUMENT_SEARCH_LINK'
+    ],
+    'empty_fund_document' => 'Document does not exist at the moment, please come back later.',
+];

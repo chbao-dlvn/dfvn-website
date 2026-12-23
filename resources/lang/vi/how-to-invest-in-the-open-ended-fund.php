@@ -1,0 +1,22 @@
+<?php
+return [
+    'title' => 'Kiến thức cơ bản về Quỹ',
+    'breadcrumb_home' => 'Trang chủ',
+    'breadcrumb_learning_invest' => 'Kiến thức đầu tư',
+    'breadcrumb_open_ended_fund_basics' => 'Kiến thức về Quỹ mở',
+    'breadcrumb_open_ended_fund_detail' => 'Chi Tiết Cơ Bản Về Quỹ',
+    'section_title' => 'LÀM THẾ NÀO ĐỂ ĐẦU TƯ VÀO QUỸ MỞ?',
+    'investment_instructions' => 'Cách thức để đầu tư vào quỹ mở đơn giản, thuận tiện và dễ kiểm soát. Các bước cụ thể để đầu tư vào quỹ mở theo sơ đồ sau:',
+    'investment_image_alt' => 'how to invest',
+    'investment_opportunity' => 'Để khuyến khích NĐT tham gia và trải nghiệm cơ hội đầu tư vào thị trường chứng khoán Việt Nam thông qua Quỹ DFVN-CAF, DFVN đang đưa ra Chương trình đầu tư định kỳ với nhiều ưu điểm hấp dẫn cho NĐT. Sau khi hoàn thành thủ tục đăng ký Chương trình đầu tư định kỳ với DFVN thì Lệnh Giao dịch Tự động sẽ có hiệu lực, NĐT chỉ cần chuyển tiền định kỳ mà không phải bổ sung Phiếu lệnh Mua như hình thức đầu tư thông thường. NĐT có thể theo dõi tiến trình đầu tư của mình thông qua xác nhận chuyển tiền vào Quỹ, thông báo kết quả giao dịch và sao kê tài khoản hàng tháng mà DFVN gửi cho NĐT.',
+    'sip_guide' => 'Vui lòng tham khảo thêm hướng dẫn Chương trình đầu tư định kỳ ',
+    'sip_guide_here' => 'Tại đây',
+    'contact_us' => 'Liên hệ chúng tôi',
+    'menu_1' => '1. Quỹ mở là gì?',
+    'menu_2' => '2. Quỹ mở mang lại cho nhà đầu tư lợi ích gì?',
+    'menu_3' => '3. Quỹ mở dành cho ai?',
+    'menu_4' => '4. Quỹ mở có tiềm năng tăng trưởng như thế nào?',
+    'menu_5' => '5. Làm thế nào để đầu tư vào quỹ mở?',
+    'image_url' => '/dfvn/sites/default/files/inline-images/Annotation%202019-09-30%20152147.png',
+    'image_alt' => 'how to invest',
+];

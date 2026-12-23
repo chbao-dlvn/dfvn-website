@@ -1,0 +1,339 @@
+@import '../variables';
+@import '../bootstrap-base';
+
+//Custom common class for only this page
+.ldp-tuyen-dung-banner{
+
+    .one-banner .content .title-2{
+        padding-right: 0;
+        @media screen and (min-width: 768px){
+            padding-right: 40%;
+        }
+        @media screen and (min-width: 960px){
+            padding-right: 60%;
+        }
+
+        .number{
+            font-family: "Inter";
+        }
+    }
+
+    .one-banner .content .desc{
+        padding-right: 0;
+        color: $title-color2;// var(--bs-title2-text-emphasis);
+        font-size: pxToRem(18px);
+        @media screen and (min-width: 768px){
+            padding-right: 40%;
+        }
+        @media screen and (min-width: 960px){
+            padding-right: 50%;
+        }
+    }
+
+    .section-header__title{
+        margin-bottom: 4px !important;
+        text-align: center !important;
+    }
+
+    .section-header__subtitle{
+        text-align: center !important;
+        border: none !important;
+        color: var(--bs-title-text-emphasis);
+    }
+
+    .one-banner .content .external-link{
+        color: $title-color2; //var(--bs-title2-text-emphasis);
+    }
+
+    #form-nop-ho-so{
+        padding: 0 !important;
+        .support-form__input{
+            margin: 0 auto;
+        }
+        .min-div{
+            height: 65px;
+            overflow: auto;
+        }
+    }
+
+    .promotion-banner{
+        box-shadow: 0 12px 22px rgb(0 0 0 / 4%);
+        border-radius: 18px;
+        @media screen and (min-width: 960px){
+            border-radius: 24px;
+        }
+    }
+
+    .swiper-pagination-add-on-product.dialog-swiper{
+        margin-top: 10px;
+    }
+}
+
+.container.ldp-tuyen-dung-banner{
+    padding: 12px;
+    @media screen and (min-width: 768px){
+        padding: 0;
+    }
+    @media screen and (min-width: 960px){
+        padding: 0 55px;
+    }
+
+    picture {
+        //justify-content: center !important;
+        img{
+            &.img-banner{
+                max-width: 220px !important;
+                @media screen and (min-width: 375px){
+                   max-width: 220px !important;
+                }
+
+                @media screen and (min-width: 390px){
+                    max-width: 240px !important;
+                }
+
+                @media screen and (min-width: 426px){
+                    //max-width: 200px !important;
+                }
+
+                @media screen and (min-width: 768px){
+                    max-width: 280px !important;
+                }
+                @media screen and (min-width: 960px){
+                   max-width: 290px !important;
+                }
+                @media screen and (min-width: 1200px){
+                   max-width: 493px !important;
+                }
+            }
+
+            @media screen and (min-width: 768px){
+
+            }
+            @media screen and (min-width: 1200px){
+
+            }
+        }
+
+        @media screen and (min-width: 426px){
+            justify-content: end !important;
+        }
+        @media screen and (min-width: 960px){
+
+        }
+        @media screen and (min-width: 1200px){
+
+        }
+
+    }
+}
+
+.advantages-wrapper{
+
+    padding: 26px 0;
+    border-radius: 18px;
+    //background-color: $bg-color;
+
+
+    @media screen and (min-width: 768px) {
+        border-radius: 24px;
+    }
+
+    @media screen and (min-width: 960px) {
+        padding: 26px 68px;
+    }
+
+    .outstanding-advantages__slider{
+        margin-top: 26px;
+        padding: 0;
+        @media screen and (min-width: 768px) {
+            padding: 0 13px;
+        }
+
+        @media screen and (min-width: 960px) {
+            padding: 0 26px;
+        }
+    }
+
+    .advantagesSwiper{
+        padding-bottom: 0;
+        @media screen and (min-width: 768px) {
+            //padding-bottom: 26px
+        }
+    }
+
+    .swiper-slide {
+        height: auto;
+        border-radius: 18px;
+        padding: 6px;
+        color: $secondary-color;//var(--bs-secondary-text-emphasis);
+        transition: background-color 0.35s ease;
+        &:hover{
+            background: $primary-color;
+            cursor:pointer;
+            color: #FFF;
+        }
+
+        min-height: 268px;
+    }
+
+    .swiper-pagination-add-on-product{
+        margin-top: 26px;
+        height: 10px;
+        line-height: 10px;
+    }
+
+    .advantages-item{
+        border-radius: 18px;
+        padding-top: 20px;
+        padding-bottom: 12px;
+        padding-left: 18px;
+        padding-right: 18px;
+
+        &__icon{
+            width: 75px;
+            height: 75px;
+            background-color: #FFF;
+            border: 1px solid $be_light;
+            border-radius: 100px;
+            margin-bottom: 8px;
+            @media screen and (min-width: 768px) {
+                width: 64px;
+                height: 64px;
+                margin-bottom: 24px;
+            }
+        }
+        &__title{
+            font-size: pxToRem(20px);
+            line-height: 23px;
+            font-weight: 500;
+            margin-bottom: 10px !important;
+            @media screen and (min-width: 768px) {
+                font-size: pxToRem(18px);
+            }
+        }
+        &__desc{
+            font-size: pxToRem(14px);
+            font-weight: 300;
+            line-height: 19px;
+            @media screen and (min-width: 768px) {
+                font-size: pxToRem(14px);
+            }
+        }
+    }
+
+}
+
+.quy-trinh-tuyen-dung{
+    &__banner{
+        margin-top: 26px;
+        img{
+            border-radius: 18px;
+            @media screen and (min-width: 960px){
+                border-radius: 24px;
+            }
+        }
+    }
+}
+
+.testimonial-slider{
+
+    margin-top: 26px;
+
+    .testimonial-dialog{
+        background-image: url('../../images/tuyen-dung/bubble-testimonial.png');
+        background-position: left top;
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 181px;
+        padding: 10px 0 10px 10px;
+        margin-bottom: 0;
+
+        @media screen and (min-width: 960px) {
+            padding: 13px;
+            margin-bottom: 10px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            padding: 29px;
+            margin-bottom: 16px;
+        }
+
+        &__msg{
+            font-size: pxToRem(16px);
+            font-weight: 300;
+            color: var(--bs-secondary-text-emphasis);
+            line-height: 21px;
+            padding: 10px 10px 10px 0;
+            margin: 0;
+            text-indent: -0.9em;
+            padding-left: 29px;
+
+        }
+        q::before{
+            content: open-quote;
+            vertical-align: -0.3em;
+            padding-right: 8px;
+        }
+
+        q::after{
+            content: close-quote;
+            margin-left: 0.5em;
+            vertical-align: -0.1em;
+            transform: translateY(23px);
+
+            @media screen and (min-width: 768px) {
+                margin-left: 0.5em;
+            }
+        }
+
+        q::before, q::after {
+            color: $primary-color;
+            quotes: "\201C""\201D""\2018""\2019";
+            display: inline-block;
+            font-family: sans-serif;
+            line-height: 0.1em;
+            font-size: pxToRem(48px);
+            font-weight: 500;
+
+            @media screen and (min-width: 768px) {
+                font-size: pxToRem(48px);
+            }
+        }
+    }
+
+    .testimonial-owner{
+
+        &__avatar{
+            margin-right: 8px;
+        }
+
+        &__name{
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 21px;
+            color: var(--bs-secondary-text-emphasis);
+            margin-bottom: 4px;
+        }
+        &__position{
+            font-size: 16px;
+            line-height: 21px;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--bs-title2-text-emphasis);
+            margin:0;
+        }
+
+    }
+}
+
+.container.ldp-tuyen-dung-bubble-slider{
+    .section-wrapper{
+        padding: 0;
+        @media screen and (min-width: 768px) {
+            padding: 0 25px;
+        }
+        @media screen and (min-width: 960px) {
+            padding: 0 47.5px;
+        }
+    }
+}
